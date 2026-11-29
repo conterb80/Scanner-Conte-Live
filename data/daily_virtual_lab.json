@@ -6580,10 +6580,16 @@
       "reference": "https://tipsaudit.com/match/19802/vfb-stuttgart-vs-eintracht-frankfurt-2026-11-28",
       "origin": "live bookmaker observation via TipsAudit public feed",
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
-      "settled_at": null
+      "status": "lost",
+      "pnl": -1,
+      "score": "2-2",
+      "settled_at": "2026-11-29T00:34:12.800Z",
+      "verified_ft_result": "X",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401884726/eintracht-frankfurt-vfb-stuttgart",
+      "settlement_publication": "2026-11-29T00:34:12.800Z",
+      "settlement_verification": "espn_scoreboard",
+      "independent_ft_verification": true
     },
     {
       "id": "tipsaudit-19825:TIPSAUDIT_VALUE_1X2",
@@ -6634,10 +6640,16 @@
       "reference": "https://tipsaudit.com/match/19827/real-madrid-vs-alaves-2026-11-28",
       "origin": "live bookmaker observation via TipsAudit public feed",
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
-      "settled_at": null
+      "status": "lost",
+      "pnl": -1,
+      "score": "1-2",
+      "settled_at": "2026-11-29T00:34:12.800Z",
+      "verified_ft_result": "2",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401882789/alaves-real-madrid",
+      "settlement_publication": "2026-11-29T00:34:12.800Z",
+      "settlement_verification": "espn_scoreboard",
+      "independent_ft_verification": true
     },
     {
       "id": "tipsaudit-20409:TIPSAUDIT_VALUE_1X2",
@@ -7958,10 +7970,10 @@
   "last_check": "2026-11-28T15:33:14.004Z",
   "stats": {
     "total": 206,
-    "pending": 5,
+    "pending": 3,
     "won": 109,
-    "lost": 92,
-    "pnl": 19.67
+    "lost": 94,
+    "pnl": 17.67
   },
-  "last_settlement_check": "2026-11-28T03:54:43.921Z"
+  "last_settlement_check": "2026-11-29T00:34:12.800Z"
 }

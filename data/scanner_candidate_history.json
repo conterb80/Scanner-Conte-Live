@@ -6377,11 +6377,11 @@
       "first_odds": 1.89,
       "first_bookmaker": "1xBet",
       "appearances": 2,
-      "result_status": "pending",
-      "result_source": "Esito non ancora verificato",
-      "result_verified_independently": false,
-      "result_recorded_at": null,
-      "virtual_pnl": null
+      "result_status": "lost",
+      "result_source": "ESPN public scoreboard",
+      "result_verified_independently": true,
+      "result_recorded_at": "2026-11-29T00:34:12.800Z",
+      "virtual_pnl": -1
     }
   ],
   "stats": {
@@ -6389,14 +6389,14 @@
     "primary": 39,
     "alternatives_only": 31,
     "won": 35,
-    "lost": 31,
-    "pending": 4,
+    "lost": 32,
+    "pending": 3,
     "unmatched": 0,
-    "virtual_pnl": 3.18,
-    "settled": 66,
-    "virtual_roi": 4.82
+    "virtual_pnl": 2.18,
+    "settled": 67,
+    "virtual_roi": 3.25
   },
   "last_snapshot_at": "2026-11-28T22:36:50.503Z",
-  "last_result_check_at": "2026-11-28T03:54:43.921Z",
+  "last_result_check_at": "2026-11-29T00:34:12.800Z",
   "result_note": "Fonte e verifica indipendente riportate per ciascun esito quando disponibili. Le quote sono riferimenti, non Bet365 live. Nessun dato REAL del telefono."
 }
