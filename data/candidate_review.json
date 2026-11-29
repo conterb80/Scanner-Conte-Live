@@ -1,12 +1,12 @@
 {
   "schema": "scanner-conte-candidate-review-v1",
   "version": 1,
-  "generated_at": "2026-11-28T22:36:50.503Z",
-  "status": "NO_ELIGIBLE_OBSERVATIONS",
+  "generated_at": "2026-11-29T01:25:05.636Z",
+  "status": "SOURCE_STALE",
   "source_last_check": "2026-11-28T15:33:14.004Z",
   "source_max_age_hours": 36,
   "scope": "Solo partite della giornata corrente Europe/Rome, con osservazioni registrate oggi.",
-  "scope_day": "2026-11-28",
+  "scope_day": "2026-11-29",
   "allow_manual_real_registration_today": true,
   "market_coverage": [
     "1X2"
@@ -19,14 +19,14 @@
   "disclaimer": "Candidate sperimentali, non raccomandazioni con vantaggio dimostrato o quote Bet365 correnti.",
   "scan_stats": {
     "paper_records": 206,
-    "scanned_today": 59,
-    "leagues_today": 35,
-    "last_scan_completed_at": "2026-11-28T15:33:14.004Z",
+    "scanned_today": null,
+    "leagues_today": null,
+    "last_scan_completed_at": null,
     "eligible_observations": 0,
     "eligible_core": 0,
     "eligible_value": 0,
-    "settled_paper_samples": 201,
-    "settled_paper_roi_pct": 9.8
+    "settled_paper_samples": 203,
+    "settled_paper_roi_pct": 8.7
   },
   "shortlist": [],
   "alternatives": []
