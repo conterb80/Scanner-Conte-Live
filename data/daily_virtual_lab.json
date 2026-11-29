@@ -6613,10 +6613,14 @@
       "reference": "https://tipsaudit.com/match/19825/palmeiras-vs-estudiantes-lp-2026-11-28",
       "origin": "live bookmaker observation via TipsAudit public feed",
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
+      "status": "lost",
+      "pnl": -1,
       "score": null,
-      "settled_at": null
+      "settled_at": "2026-11-29T03:03:11.214Z",
+      "verified_ft_result": "1",
+      "settlement_source": "TipsAudit public record (1X2 FT)",
+      "settlement_reference": "https://tipsaudit.com/track-record",
+      "settlement_publication": "2026-11-29T03:00:16+00:00"
     },
     {
       "id": "tipsaudit-19827:TIPSAUDIT_VALUE_1X2",
@@ -6673,10 +6677,14 @@
       "reference": "https://tipsaudit.com/match/20409/coquimbo-unido-vs-deportes-limache-2026-11-28",
       "origin": "live bookmaker observation via TipsAudit public feed",
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
+      "status": "won",
+      "pnl": 0.76,
       "score": null,
-      "settled_at": null
+      "settled_at": "2026-11-29T03:03:11.215Z",
+      "verified_ft_result": "1",
+      "settlement_source": "TipsAudit public record (1X2 FT)",
+      "settlement_reference": "https://tipsaudit.com/track-record",
+      "settlement_publication": "2026-11-29T03:00:16+00:00"
     }
   ],
   "checks": [
@@ -7970,10 +7978,10 @@
   "last_check": "2026-11-28T15:33:14.004Z",
   "stats": {
     "total": 206,
-    "pending": 3,
-    "won": 109,
-    "lost": 94,
-    "pnl": 17.67
+    "pending": 1,
+    "won": 110,
+    "lost": 95,
+    "pnl": 17.43
   },
-  "last_settlement_check": "2026-11-29T00:34:12.800Z"
+  "last_settlement_check": "2026-11-29T03:03:11.215Z"
 }
