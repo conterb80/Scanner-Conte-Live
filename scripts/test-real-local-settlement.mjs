@@ -6,9 +6,9 @@ const start=code.indexOf('const normalizeTeamName=');
 const end=code.indexOf('let resultSyncBusy=',start);
 assert.ok(start>0&&end>start,'local settlement matcher exists');
 const {sameFixture,scoreSelection}=new Function(code.slice(start,end)+'\nreturn {sameFixture,scoreSelection};')();
-const feed=JSON.parse(readFileSync('data/results_public.json','utf8'));
-const porto=feed.fixtures.find(f=>f.home==='Vitória de Guimaraes'&&f.away==='FC Porto'&&f.status==='FT');
-assert.ok(porto,'public results contain verified Vitória–Porto FT');
+// Fixed synthetic regression fixture: never read or write the rolling results feed.
+// This is test-only data, not a verified historical result or a settlement input.
+const porto=Object.freeze({home:'Vitória de Guimaraes',away:'FC Porto',status:'FT',kickoff:'2026-11-08T19:00:00Z',home_goals:1,away_goals:2});
 assert.equal(porto.home_goals,1);assert.equal(porto.away_goals,2);
 for(const match of ['Vitória Guimarães – Porto','Vitoria de Guimaraes - FC Porto','Guimarães - Porto','Vitória – FC Porto','Victoria Guimares Porto','Victoria Guimares - Porto','vitoria de guimaraes fc porto']){
  assert.equal(sameFixture({date:'2026-11-08',match},porto),true,match);
