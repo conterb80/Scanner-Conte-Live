@@ -1,7 +1,7 @@
 {
   "schema": "scanner-conte-weekly-lab-v1",
   "version": 1,
-  "generated_at": "2026-11-29T16:13:47.613Z",
+  "generated_at": "2026-11-30T03:27:27.702Z",
   "timezone": "Europe/Rome",
   "scope": "Solo laboratori pubblici e virtuali: daily e auto. REAL e registri locali esclusi.",
   "retention": "Riepilogo addizionale non distruttivo: gli esperimenti originari restano invariati.",
@@ -224,58 +224,58 @@
       "week_end": "2026-11-29",
       "lab": "daily",
       "total": 21,
-      "pending": 3,
-      "won": 8,
-      "lost": 10,
+      "pending": 0,
+      "won": 9,
+      "lost": 12,
       "push": 0,
       "void": 0,
-      "settled": 18,
-      "stake_settled": 18,
-      "pnl": -2.59,
-      "roi_pct": -14.4,
+      "settled": 21,
+      "stake_settled": 21,
+      "pnl": -4.27,
+      "roi_pct": -20.3,
       "by_market": [
         {
           "name": "1X2",
           "total": 21,
-          "pending": 3,
-          "won": 8,
-          "lost": 10,
+          "pending": 0,
+          "won": 9,
+          "lost": 12,
           "push": 0,
           "void": 0,
-          "settled": 18,
-          "stake_settled": 18,
-          "pnl": -2.59,
-          "roi_pct": -14.4
+          "settled": 21,
+          "stake_settled": 21,
+          "pnl": -4.27,
+          "roi_pct": -20.3
         }
       ],
       "by_strategy": [
         {
           "name": "TIPSAUDIT_VALUE_1X2",
           "total": 21,
-          "pending": 3,
-          "won": 8,
-          "lost": 10,
+          "pending": 0,
+          "won": 9,
+          "lost": 12,
           "push": 0,
           "void": 0,
-          "settled": 18,
-          "stake_settled": 18,
-          "pnl": -2.59,
-          "roi_pct": -14.4
+          "settled": 21,
+          "stake_settled": 21,
+          "pnl": -4.27,
+          "roi_pct": -20.3
         }
       ],
       "by_odds_band": [
         {
           "name": "<1.50",
           "total": 7,
-          "pending": 1,
-          "won": 4,
+          "pending": 0,
+          "won": 5,
           "lost": 2,
           "push": 0,
           "void": 0,
-          "settled": 6,
-          "stake_settled": 6,
-          "pnl": -0.48,
-          "roi_pct": -8
+          "settled": 7,
+          "stake_settled": 7,
+          "pnl": -0.16,
+          "roi_pct": -2.3
         },
         {
           "name": "1.50-1.99",
@@ -306,15 +306,15 @@
         {
           "name": "2.50+",
           "total": 7,
-          "pending": 2,
+          "pending": 0,
           "won": 1,
-          "lost": 4,
+          "lost": 6,
           "push": 0,
           "void": 0,
-          "settled": 5,
-          "stake_settled": 5,
-          "pnl": -1.55,
-          "roi_pct": -31
+          "settled": 7,
+          "stake_settled": 7,
+          "pnl": -3.55,
+          "roi_pct": -50.7
         }
       ],
       "scan_checks": 7,
