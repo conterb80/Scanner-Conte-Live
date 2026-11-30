@@ -7,10 +7,10 @@
   "history_quality": "Quote fotografate prima dell’inizio. Controllo su campione, non sistema validato.",
   "stats": {
     "total": 330,
-    "pending": 34,
-    "won": 150,
+    "pending": 32,
+    "won": 152,
     "lost": 146,
-    "pnl": -28.27
+    "pnl": -26.8
   },
   "records": [
     {
@@ -6408,13 +6408,15 @@
       "odds": 1.85,
       "market_probability_pct": 51.17,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.85,
+      "score": "1-2",
       "captured_at": "2026-11-28T01:26:07.182Z",
-      "settled_at": null,
+      "settled_at": "2026-11-30T20:12:21.396Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401875095/atalanta-lecce"
     },
     {
       "id": "fd-I1-20261130-lecce-atalanta:OVER25_CONTROLLO",
@@ -6428,13 +6430,15 @@
       "odds": 1.62,
       "market_probability_pct": 58.67,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.62,
+      "score": "1-2",
       "captured_at": "2026-11-28T01:26:07.182Z",
-      "settled_at": null,
+      "settled_at": "2026-11-30T20:12:21.396Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401875095/atalanta-lecce"
     },
     {
       "id": "fd-I1-20261130-cagliari-milan:FAVORITA_1X2_CONTROLLO",
@@ -7150,6 +7154,6 @@
     }
   ],
   "last_result_check": "2026-10-25T19:55:52.287Z",
-  "last_open_result_check": "2026-11-30T18:19:25.096Z",
+  "last_open_result_check": "2026-11-30T20:12:21.396Z",
   "last_verified_result_audit": "2026-11-10T10:18:49.596Z"
 }
