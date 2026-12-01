@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-results-public-v1",
-  "checked_at": "2026-11-30T20:12:19.827Z",
+  "checked_at": "2026-12-01T11:45:42.892Z",
   "source": "ESPN public scoreboard + verified official match reports",
   "coverage": {
     "leagues": [
@@ -17,9 +17,9 @@
       "por.1"
     ],
     "days": [
-      "20261128",
       "20261129",
-      "20261130"
+      "20261130",
+      "20261201"
     ],
     "queries": 33,
     "succeeded": 33,
@@ -3807,6 +3807,90 @@
       "away_goals": 2,
       "source": "ESPN public scoreboard",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401875095/atalanta-lecce",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-esp.2-401883303",
+      "kickoff": "2026-11-30T19:30:00.000Z",
+      "status": "FT",
+      "league": "LaLiga Hypermotion",
+      "league_code": "esp.2",
+      "home": "Real Oviedo",
+      "away": "RC Celta Fortuna",
+      "home_goals": 2,
+      "away_goals": 2,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883303/rc-celta-fortuna-real-oviedo",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-ita.2-401899526",
+      "kickoff": "2026-11-30T19:30:00.000Z",
+      "status": "FT",
+      "league": "Serie B",
+      "league_code": "ita.2",
+      "home": "Catanzaro",
+      "away": "US Avellino",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899526/us-avellino-catanzaro",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-ita.1-401875019",
+      "kickoff": "2026-11-30T19:45:00.000Z",
+      "status": "FT",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "home": "Cagliari",
+      "away": "AC Milan",
+      "home_goals": 0,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875019/ac-milan-cagliari",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-esp.1-401882792",
+      "kickoff": "2026-11-30T20:00:00.000Z",
+      "status": "FT",
+      "league": "LaLiga",
+      "league_code": "esp.1",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "home_goals": 0,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882792/getafe-espanyol",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-por.1-401885386",
+      "kickoff": "2026-11-30T20:15:00.000Z",
+      "status": "FT",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "home": "Benfica",
+      "away": "FC Famalicao",
+      "home_goals": 4,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885386/fc-famalicao-benfica",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-por.1-401885391",
+      "kickoff": "2026-11-30T20:15:00.000Z",
+      "status": "FT",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "home": "Casa Pia",
+      "away": "Braga",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885391/braga-casa-pia",
       "verification": "espn_scoreboard"
     }
   ]
