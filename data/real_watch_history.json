@@ -1325,16 +1325,45 @@
       "result_source": "TipsAudit public record (1X2 FT)",
       "real_bet_status": "NOT_TRACKED_PUBLICLY",
       "result_verified_independently": false
+    },
+    {
+      "id": "tipsaudit-20840:TIPSAUDIT_VALUE_1X2|2026-12-01T19:45:00+00:00|1X2|Away",
+      "source_id": "tipsaudit-20840:TIPSAUDIT_VALUE_1X2",
+      "match": "Northampton - Fleetwood Town",
+      "league": "League Two",
+      "kickoff": "2026-12-01T19:45:00+00:00",
+      "market": "1X2",
+      "selection": "Away",
+      "category": "VALUE",
+      "reference_odds": 2.25,
+      "reference_bookmaker": "Unibet (NL)",
+      "captured_at": "2026-12-01T08:59:31.769Z",
+      "reference_link": "https://tipsaudit.com/match/20840/northampton-vs-fleetwood-town-2026-12-01",
+      "external_fair_odds": 2.17,
+      "external_reference_gap_pct": 3.69,
+      "rank_score": 14.76,
+      "model_probability_pct": null,
+      "model_status": "XG_NOT_AVAILABLE",
+      "is_bet365_quote": false,
+      "kind": "OBSERVATION_ONLY",
+      "scope_day": "2026-12-01",
+      "first_seen": "2026-12-01T08:59:32.714Z",
+      "position": "PRINCIPALE",
+      "result_status": "pending",
+      "settled_at": null,
+      "virtual_pnl": null,
+      "result_source": null,
+      "real_bet_status": "NOT_TRACKED_PUBLICLY"
     }
   ],
   "stats": {
-    "observed": 44,
-    "main": 29,
+    "observed": 45,
+    "main": 30,
     "reserves": 15,
     "settled": 29,
     "won": 13,
     "lost": 16,
-    "pending": 0,
+    "pending": 1,
     "theoretical_stake": 29,
     "theoretical_pnl": -3.13,
     "theoretical_roi_pct": -10.79,
@@ -1342,5 +1371,5 @@
     "independent_result_verification": false
   },
   "created_at": "2026-11-08T09:39:18.978Z",
-  "last_check_at": "2026-11-30T21:27:11.599Z"
+  "last_check_at": "2026-12-01T08:59:32.714Z"
 }

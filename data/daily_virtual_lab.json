@@ -6778,6 +6778,33 @@
       "settlement_source": "TipsAudit public record (1X2 FT)",
       "settlement_reference": "https://tipsaudit.com/track-record",
       "settlement_publication": "2026-11-30T03:25:12+00:00"
+    },
+    {
+      "id": "tipsaudit-20840:TIPSAUDIT_VALUE_1X2",
+      "source_id": "20840",
+      "strategy": "TIPSAUDIT_VALUE_1X2",
+      "match": "Northampton - Fleetwood Town",
+      "league": "League Two",
+      "kickoff": "2026-12-01T19:45:00+00:00",
+      "selection": "Away",
+      "market": "1X2",
+      "bookmaker": "Unibet (NL)",
+      "odds": 2.25,
+      "fair_odds": 2.17,
+      "edge": 0.0379,
+      "bookmaker_quote_status": "source actionable, not guaranteed executable",
+      "captured_at": "2026-12-01T08:59:31.769Z",
+      "capture_day": "2026-12-01",
+      "provider_generated_at": "2026-12-01T08:59:32+00:00",
+      "benchmark_read_at": "2026-12-01T07:34:43+00:00",
+      "provider": "TipsAudit (external signal, NOT our own betting model)",
+      "reference": "https://tipsaudit.com/match/20840/northampton-vs-fleetwood-town-2026-12-01",
+      "origin": "live bookmaker observation via TipsAudit public feed",
+      "stake_virtual": 1,
+      "status": "pending",
+      "pnl": null,
+      "score": null,
+      "settled_at": null
     }
   ],
   "checks": [
@@ -8114,12 +8141,36 @@
       "created": 3,
       "source": "TipsAudit",
       "test_only": true
+    },
+    {
+      "day": "2026-12-01",
+      "checked_at": "2026-12-01T08:59:31.769Z",
+      "source_generated_at": "2026-12-01T08:59:32+00:00",
+      "scanned_predictions": 35,
+      "source_total_predictions": 319,
+      "scope_day": "2026-12-01",
+      "scope_timezone": "Europe/Rome",
+      "scanned_unique_matches": 35,
+      "scanned_league_counts": {
+        "League One": 12,
+        "League Two": 12,
+        "Copa del Rey": 4,
+        "DFB Pokal": 4,
+        "Bulgaria First League": 1,
+        "Coppa Italia": 1,
+        "Premier League": 1
+      },
+      "scanned_league_total": 7,
+      "eligible_actionable": 1,
+      "created": 1,
+      "source": "TipsAudit",
+      "test_only": true
     }
   ],
-  "last_check": "2026-11-29T15:35:39.342Z",
+  "last_check": "2026-12-01T08:59:31.769Z",
   "stats": {
-    "total": 209,
-    "pending": 1,
+    "total": 210,
+    "pending": 2,
     "won": 111,
     "lost": 97,
     "pnl": 15.75
