@@ -1349,11 +1349,12 @@
       "scope_day": "2026-12-01",
       "first_seen": "2026-12-01T08:59:32.714Z",
       "position": "PRINCIPALE",
-      "result_status": "pending",
-      "settled_at": null,
-      "virtual_pnl": null,
-      "result_source": null,
-      "real_bet_status": "NOT_TRACKED_PUBLICLY"
+      "result_status": "won",
+      "settled_at": "2026-12-02T17:27:55.994Z",
+      "virtual_pnl": 1.25,
+      "result_source": "TipsAudit public record (1X2 FT)",
+      "real_bet_status": "NOT_TRACKED_PUBLICLY",
+      "result_verified_independently": false
     },
     {
       "id": "tipsaudit-20986:TIPSAUDIT_VALUE_1X2|2026-12-02T18:00:00+00:00|1X2|Away",
@@ -1447,16 +1448,16 @@
     "observed": 48,
     "main": 32,
     "reserves": 16,
-    "settled": 29,
-    "won": 13,
+    "settled": 30,
+    "won": 14,
     "lost": 16,
-    "pending": 3,
-    "theoretical_stake": 29,
-    "theoretical_pnl": -3.13,
-    "theoretical_roi_pct": -10.79,
+    "pending": 2,
+    "theoretical_stake": 30,
+    "theoretical_pnl": -1.88,
+    "theoretical_roi_pct": -6.27,
     "independently_verified_settled": 5,
     "independent_result_verification": false
   },
   "created_at": "2026-11-08T09:39:18.978Z",
-  "last_check_at": "2026-12-02T11:47:07.897Z"
+  "last_check_at": "2026-12-02T17:27:56.281Z"
 }

@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-real-watch-today-v1",
-  "generated_at": "2026-12-02T11:47:07.897Z",
+  "generated_at": "2026-12-02T17:27:56.281Z",
   "scope_day": "2026-12-02",
   "status": "OBSERVATIONS_AVAILABLE",
   "source_last_check": "2026-12-02T07:15:02.444Z",
@@ -105,13 +105,13 @@
     "observed": 48,
     "main": 32,
     "reserves": 16,
-    "settled": 29,
-    "won": 13,
+    "settled": 30,
+    "won": 14,
     "lost": 16,
-    "pending": 3,
-    "theoretical_stake": 29,
-    "theoretical_pnl": -3.13,
-    "theoretical_roi_pct": -10.79,
+    "pending": 2,
+    "theoretical_stake": 30,
+    "theoretical_pnl": -1.88,
+    "theoretical_roi_pct": -6.27,
     "independently_verified_settled": 5,
     "independent_result_verification": false
   }
