@@ -1,12 +1,12 @@
 {
   "schema": "scanner-conte-candidate-review-v1",
   "version": 1,
-  "generated_at": "2026-12-01T09:05:49.067Z",
-  "status": "PRELIMINARY_CANDIDATES",
+  "generated_at": "2026-12-02T06:56:42.086Z",
+  "status": "SOURCE_STALE",
   "source_last_check": "2026-12-01T08:59:31.769Z",
   "source_max_age_hours": 36,
   "scope": "Solo partite della giornata corrente Europe/Rome, con osservazioni registrate oggi.",
-  "scope_day": "2026-12-01",
+  "scope_day": "2026-12-02",
   "allow_manual_real_registration_today": false,
   "market_coverage": [
     "1X2"
@@ -19,52 +19,15 @@
   "disclaimer": "Candidate sperimentali, non raccomandazioni con vantaggio dimostrato o quote Bet365 correnti.",
   "scan_stats": {
     "paper_records": 210,
-    "scanned_today": 35,
-    "leagues_today": 7,
-    "last_scan_completed_at": "2026-12-01T08:59:31.769Z",
-    "eligible_observations": 1,
+    "scanned_today": null,
+    "leagues_today": null,
+    "last_scan_completed_at": null,
+    "eligible_observations": 0,
     "eligible_core": 0,
-    "eligible_value": 1,
+    "eligible_value": 0,
     "settled_paper_samples": 208,
     "settled_paper_roi_pct": 7.6
   },
-  "shortlist": [
-    {
-      "id": "tipsaudit-20840:TIPSAUDIT_VALUE_1X2",
-      "kind": "EXPERIMENTAL_OBSERVATION_NOT_REAL",
-      "match": "Northampton - Fleetwood Town",
-      "league": "League Two",
-      "kickoff": "2026-12-01T19:45:00+00:00",
-      "market": "1X2",
-      "selection": "Away",
-      "category": "VALUE",
-      "reference_odds": 2.25,
-      "reference_bookmaker": "Unibet (NL)",
-      "external_fair_odds": 2.17,
-      "external_benchmark_probability_pct": 46.1,
-      "external_reference_gap_pct": 3.69,
-      "relative_screening_score": 62,
-      "captured_at": "2026-12-01T08:59:31.769Z",
-      "reference_link": "https://tipsaudit.com/match/20840/northampton-vs-fleetwood-town-2026-12-01",
-      "source": "TipsAudit public pre-match paper signals",
-      "source_is_independent_model": false,
-      "why": [
-        "Quota osservata 2.25 contro quota equa 2.17 stimata dalla fonte esterna (+ 3.7% di scostamento).",
-        "Dato osservato da Unibet (NL) e registrato prima della partita.",
-        "Non sono stati ancora verificati qui forma, formazioni, assenze e quota Bet365 corrente."
-      ],
-      "cautions": [
-        "CORE/VALUE identifica solo una fascia di quota, non un rischio dimostrato.",
-        "Punteggio 62 = ordinamento tecnico delle osservazioni, non probabilità di vincita.",
-        "Il valore equo deriva dalla stessa fonte della quota: nessun vantaggio indipendente confermato."
-      ],
-      "historical": {
-        "settled": 115,
-        "observed_roi_pct": 15.6,
-        "reliable_edge_validation": false,
-        "meaning": "Retrospettiva descrittiva di un campione ancora piccolo, non previsione."
-      }
-    }
-  ],
+  "shortlist": [],
   "alternatives": []
 }
