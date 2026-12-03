@@ -6865,10 +6865,14 @@
       "reference": "https://tipsaudit.com/match/21013/newcastle-vs-manchester-united-2026-12-02",
       "origin": "live bookmaker observation via TipsAudit public feed",
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
+      "status": "lost",
+      "pnl": -1,
       "score": null,
-      "settled_at": null
+      "settled_at": "2026-12-03T21:34:01.755Z",
+      "verified_ft_result": "1",
+      "settlement_source": "TipsAudit public record (1X2 FT)",
+      "settlement_reference": "https://tipsaudit.com/track-record",
+      "settlement_publication": "2026-12-03T21:30:06+00:00"
     },
     {
       "id": "tipsaudit-21014:TIPSAUDIT_VALUE_1X2",
@@ -8314,10 +8318,10 @@
   "last_check": "2026-12-03T09:04:44.636Z",
   "stats": {
     "total": 213,
-    "pending": 2,
+    "pending": 1,
     "won": 114,
-    "lost": 97,
-    "pnl": 17.91
+    "lost": 98,
+    "pnl": 16.91
   },
-  "last_settlement_check": "2026-12-03T15:51:12.422Z"
+  "last_settlement_check": "2026-12-03T21:34:01.755Z"
 }
