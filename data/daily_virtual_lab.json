@@ -6832,10 +6832,16 @@
       "reference": "https://tipsaudit.com/match/20986/real-sociedad-vs-real-madrid-2026-12-02",
       "origin": "live bookmaker observation via TipsAudit public feed",
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
-      "settled_at": null
+      "status": "won",
+      "pnl": 0.45,
+      "score": "0-4",
+      "settled_at": "2026-12-03T15:51:12.422Z",
+      "verified_ft_result": "2",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-sociedad",
+      "settlement_publication": "2026-12-03T15:51:12.422Z",
+      "settlement_verification": "espn_scoreboard",
+      "independent_ft_verification": true
     },
     {
       "id": "tipsaudit-21013:TIPSAUDIT_VALUE_1X2",
@@ -6886,10 +6892,16 @@
       "reference": "https://tipsaudit.com/match/21014/barcelona-vs-atletico-madrid-2026-12-02",
       "origin": "live bookmaker observation via TipsAudit public feed",
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
-      "settled_at": null
+      "status": "won",
+      "pnl": 0.46,
+      "score": "2-1",
+      "settled_at": "2026-12-03T15:51:12.422Z",
+      "verified_ft_result": "1",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401882700/atletico-madrid-barcelona",
+      "settlement_publication": "2026-12-03T15:51:12.422Z",
+      "settlement_verification": "espn_scoreboard",
+      "independent_ft_verification": true
     }
   ],
   "checks": [
@@ -8302,10 +8314,10 @@
   "last_check": "2026-12-03T09:04:44.636Z",
   "stats": {
     "total": 213,
-    "pending": 4,
-    "won": 112,
+    "pending": 2,
+    "won": 114,
     "lost": 97,
-    "pnl": 17
+    "pnl": 17.91
   },
-  "last_settlement_check": "2026-12-02T17:27:55.995Z"
+  "last_settlement_check": "2026-12-03T15:51:12.422Z"
 }

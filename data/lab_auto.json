@@ -7,10 +7,10 @@
   "history_quality": "Quote fotografate prima dell’inizio. Controllo su campione, non sistema validato.",
   "stats": {
     "total": 341,
-    "pending": 11,
-    "won": 170,
-    "lost": 160,
-    "pnl": -28.12
+    "pending": 4,
+    "won": 174,
+    "lost": 163,
+    "pnl": -28.25
   },
   "records": [
     {
@@ -7200,13 +7200,15 @@
       "odds": 1.57,
       "market_probability_pct": 60.14,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.57,
+      "score": "2-1",
       "captured_at": "2026-12-02T13:06:41.299Z",
-      "settled_at": null,
+      "settled_at": "2026-12-03T15:51:12.517Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea"
     },
     {
       "id": "fd-E0-20261202-hull-nottmforest:FAVORITA_1X2_CONTROLLO",
@@ -7260,13 +7262,15 @@
       "odds": 1.62,
       "market_probability_pct": 58.49,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.62,
+      "score": "2-0",
       "captured_at": "2026-12-02T13:06:41.299Z",
-      "settled_at": null,
+      "settled_at": "2026-12-03T15:51:12.517Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city"
     },
     {
       "id": "fd-E0-20261202-astonvilla-everton:FAVORITA_1X2_CONTROLLO",
@@ -7280,13 +7284,15 @@
       "odds": 1.95,
       "market_probability_pct": 48.5,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.95,
+      "score": "2-1",
       "captured_at": "2026-12-02T13:06:41.299Z",
-      "settled_at": null,
+      "settled_at": "2026-12-03T15:51:12.517Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa"
     },
     {
       "id": "fd-E0-20261202-astonvilla-everton:OVER25_CONTROLLO",
@@ -7300,13 +7306,15 @@
       "odds": 1.73,
       "market_probability_pct": 54.83,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.73,
+      "score": "2-1",
       "captured_at": "2026-12-02T13:06:41.299Z",
-      "settled_at": null,
+      "settled_at": "2026-12-03T15:51:12.517Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa"
     },
     {
       "id": "fd-E0-20261202-bournemouth-brighton:OVER25_CONTROLLO",
@@ -7320,13 +7328,15 @@
       "odds": 1.73,
       "market_probability_pct": 54.83,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "0-0",
       "captured_at": "2026-12-02T13:06:41.299Z",
-      "settled_at": null,
+      "settled_at": "2026-12-03T15:51:12.517Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth"
     },
     {
       "id": "fd-E0-20261202-brentford-arsenal:FAVORITA_1X2_CONTROLLO",
@@ -7340,13 +7350,15 @@
       "odds": 1.91,
       "market_probability_pct": 49.5,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "1-1",
       "captured_at": "2026-12-02T13:06:41.299Z",
-      "settled_at": null,
+      "settled_at": "2026-12-03T15:51:12.517Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford"
     },
     {
       "id": "fd-E0-20261202-brentford-arsenal:OVER25_CONTROLLO",
@@ -7360,13 +7372,15 @@
       "odds": 1.8,
       "market_probability_pct": 52.63,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "1-1",
       "captured_at": "2026-12-02T13:06:41.299Z",
-      "settled_at": null,
+      "settled_at": "2026-12-03T15:51:12.517Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford"
     },
     {
       "id": "fd-E0-20261203-tottenham-fulham:FAVORITA_1X2_CONTROLLO",
@@ -7410,6 +7424,6 @@
     }
   ],
   "last_result_check": "2026-10-25T19:55:52.287Z",
-  "last_open_result_check": "2026-12-01T11:45:44.029Z",
+  "last_open_result_check": "2026-12-03T15:51:12.517Z",
   "last_verified_result_audit": "2026-11-10T10:18:49.596Z"
 }

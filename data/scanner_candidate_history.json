@@ -6618,11 +6618,11 @@
       "first_odds": 1.45,
       "first_bookmaker": "1xBet",
       "appearances": 1,
-      "result_status": "pending",
-      "result_source": "Esito non ancora verificato",
-      "result_verified_independently": false,
-      "result_recorded_at": null,
-      "virtual_pnl": null
+      "result_status": "won",
+      "result_source": "ESPN public scoreboard",
+      "result_verified_independently": true,
+      "result_recorded_at": "2026-12-03T15:51:12.422Z",
+      "virtual_pnl": 0.45
     },
     {
       "id": "tipsaudit-21014:TIPSAUDIT_VALUE_1X2",
@@ -6640,26 +6640,26 @@
       "first_odds": 1.46,
       "first_bookmaker": "1xBet",
       "appearances": 1,
-      "result_status": "pending",
-      "result_source": "Esito non ancora verificato",
-      "result_verified_independently": false,
-      "result_recorded_at": null,
-      "virtual_pnl": null
+      "result_status": "won",
+      "result_source": "ESPN public scoreboard",
+      "result_verified_independently": true,
+      "result_recorded_at": "2026-12-03T15:51:12.422Z",
+      "virtual_pnl": 0.46
     }
   ],
   "stats": {
     "total": 73,
     "primary": 41,
     "alternatives_only": 32,
-    "won": 37,
+    "won": 39,
     "lost": 33,
-    "pending": 3,
+    "pending": 1,
     "unmatched": 0,
-    "virtual_pnl": 3.19,
-    "settled": 70,
-    "virtual_roi": 4.56
+    "virtual_pnl": 4.1,
+    "settled": 72,
+    "virtual_roi": 5.69
   },
   "last_snapshot_at": "2026-12-03T11:46:22.495Z",
-  "last_result_check_at": "2026-12-02T17:27:55.995Z",
+  "last_result_check_at": "2026-12-03T15:51:12.422Z",
   "result_note": "Fonte e verifica indipendente riportate per ciascun esito quando disponibili. Le quote sono riferimenti, non Bet365 live. Nessun dato REAL del telefono."
 }

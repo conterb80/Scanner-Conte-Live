@@ -1379,11 +1379,12 @@
       "scope_day": "2026-12-02",
       "first_seen": "2026-12-02T07:15:03.607Z",
       "position": "PRINCIPALE",
-      "result_status": "pending",
-      "settled_at": null,
-      "virtual_pnl": null,
-      "result_source": null,
-      "real_bet_status": "NOT_TRACKED_PUBLICLY"
+      "result_status": "won",
+      "settled_at": "2026-12-03T15:51:12.422Z",
+      "virtual_pnl": 0.45,
+      "result_source": "ESPN public scoreboard",
+      "real_bet_status": "NOT_TRACKED_PUBLICLY",
+      "result_verified_independently": true
     },
     {
       "id": "tipsaudit-21014:TIPSAUDIT_VALUE_1X2|2026-12-02T20:30:00+00:00|1X2|Home",
@@ -1408,11 +1409,12 @@
       "scope_day": "2026-12-02",
       "first_seen": "2026-12-02T07:15:03.607Z",
       "position": "PRINCIPALE",
-      "result_status": "pending",
-      "settled_at": null,
-      "virtual_pnl": null,
-      "result_source": null,
-      "real_bet_status": "NOT_TRACKED_PUBLICLY"
+      "result_status": "won",
+      "settled_at": "2026-12-03T15:51:12.422Z",
+      "virtual_pnl": 0.46,
+      "result_source": "ESPN public scoreboard",
+      "real_bet_status": "NOT_TRACKED_PUBLICLY",
+      "result_verified_independently": true
     },
     {
       "id": "tipsaudit-21013:TIPSAUDIT_VALUE_1X2|2026-12-02T20:15:00+00:00|1X2|Away",
@@ -1448,16 +1450,16 @@
     "observed": 48,
     "main": 32,
     "reserves": 16,
-    "settled": 30,
-    "won": 14,
+    "settled": 32,
+    "won": 16,
     "lost": 16,
-    "pending": 2,
-    "theoretical_stake": 30,
-    "theoretical_pnl": -1.88,
-    "theoretical_roi_pct": -6.27,
-    "independently_verified_settled": 5,
+    "pending": 0,
+    "theoretical_stake": 32,
+    "theoretical_pnl": -0.97,
+    "theoretical_roi_pct": -3.03,
+    "independently_verified_settled": 7,
     "independent_result_verification": false
   },
   "created_at": "2026-11-08T09:39:18.978Z",
-  "last_check_at": "2026-12-03T10:04:57.442Z"
+  "last_check_at": "2026-12-03T15:51:12.755Z"
 }

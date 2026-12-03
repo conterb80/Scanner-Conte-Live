@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-results-public-v1",
-  "checked_at": "2026-12-02T11:47:06.558Z",
+  "checked_at": "2026-12-03T15:51:11.494Z",
   "source": "ESPN public scoreboard + verified official match reports",
   "coverage": {
     "leagues": [
@@ -17,9 +17,9 @@
       "por.1"
     ],
     "days": [
-      "20261130",
       "20261201",
-      "20261202"
+      "20261202",
+      "20261203"
     ],
     "queries": 33,
     "succeeded": 33,
@@ -3905,6 +3905,146 @@
       "away_goals": 0,
       "source": "ESPN public scoreboard",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401879221/ipswich-town-coventry-city",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-esp.1-401882698",
+      "kickoff": "2026-12-02T18:00:00.000Z",
+      "status": "FT",
+      "league": "LaLiga",
+      "league_code": "esp.1",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "home_goals": 0,
+      "away_goals": 4,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882698/real-madrid-real-sociedad",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401879218",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Manchester City",
+      "away": "Leeds United",
+      "home_goals": 2,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879218/leeds-united-manchester-city",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401879219",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879219/sunderland-liverpool",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401879220",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879220/nottingham-forest-hull-city",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401879222",
+      "kickoff": "2026-12-02T19:30:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879222/crystal-palace-chelsea",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401878750",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878750/arsenal-brentford",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401878751",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878751/everton-aston-villa",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401879217",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Newcastle United",
+      "away": "Manchester United",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879217/manchester-united-newcastle-united",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401879223",
+      "kickoff": "2026-12-02T20:15:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "AFC Bournemouth",
+      "away": "Brighton & Hove Albion",
+      "home_goals": 0,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879223/brighton-hove-albion-afc-bournemouth",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-esp.1-401882700",
+      "kickoff": "2026-12-02T20:30:00.000Z",
+      "status": "FT",
+      "league": "LaLiga",
+      "league_code": "esp.1",
+      "home": "Barcelona",
+      "away": "Atlético Madrid",
+      "home_goals": 2,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882700/atletico-madrid-barcelona",
       "verification": "espn_scoreboard"
     }
   ]
