@@ -8275,9 +8275,31 @@
       "created": 3,
       "source": "TipsAudit",
       "test_only": true
+    },
+    {
+      "day": "2026-12-03",
+      "checked_at": "2026-12-03T09:04:44.636Z",
+      "source_generated_at": "2026-12-03T09:04:45+00:00",
+      "scanned_predictions": 8,
+      "source_total_predictions": 337,
+      "scope_day": "2026-12-03",
+      "scope_timezone": "Europe/Rome",
+      "scanned_unique_matches": 8,
+      "scanned_league_counts": {
+        "Saudi Pro League": 3,
+        "Copa del Rey": 2,
+        "Allsvenskan": 1,
+        "Coppa Italia": 1,
+        "Premier League": 1
+      },
+      "scanned_league_total": 5,
+      "eligible_actionable": 0,
+      "created": 0,
+      "source": "TipsAudit",
+      "test_only": true
     }
   ],
-  "last_check": "2026-12-02T07:15:02.444Z",
+  "last_check": "2026-12-03T09:04:44.636Z",
   "stats": {
     "total": 213,
     "pending": 4,

@@ -1,7 +1,7 @@
 {
   "schema": "scanner-conte-weekly-lab-v1",
   "version": 1,
-  "generated_at": "2026-12-02T17:27:55.994Z",
+  "generated_at": "2026-12-03T09:04:44.636Z",
   "timezone": "Europe/Rome",
   "scope": "Solo laboratori pubblici e virtuali: daily e auto. REAL e registri locali esclusi.",
   "retention": "Riepilogo addizionale non distruttivo: gli esperimenti originari restano invariati.",
@@ -192,8 +192,8 @@
           "roi_pct": null
         }
       ],
-      "scan_checks": 2,
-      "source_signals_sum": 65,
+      "scan_checks": 3,
+      "source_signals_sum": 73,
       "new_tests_reported": 4
     },
     {

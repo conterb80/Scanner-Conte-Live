@@ -1,12 +1,12 @@
 {
   "schema": "scanner-conte-candidate-review-v1",
   "version": 1,
-  "generated_at": "2026-12-02T07:15:03.416Z",
-  "status": "PRELIMINARY_CANDIDATES",
-  "source_last_check": "2026-12-02T07:15:02.444Z",
+  "generated_at": "2026-12-03T09:04:45.334Z",
+  "status": "NO_ELIGIBLE_OBSERVATIONS",
+  "source_last_check": "2026-12-03T09:04:44.636Z",
   "source_max_age_hours": 36,
   "scope": "Solo partite della giornata corrente Europe/Rome, con osservazioni registrate oggi.",
-  "scope_day": "2026-12-02",
+  "scope_day": "2026-12-03",
   "allow_manual_real_registration_today": false,
   "market_coverage": [
     "1X2"
@@ -19,89 +19,15 @@
   "disclaimer": "Candidate sperimentali, non raccomandazioni con vantaggio dimostrato o quote Bet365 correnti.",
   "scan_stats": {
     "paper_records": 213,
-    "scanned_today": 30,
-    "leagues_today": 8,
-    "last_scan_completed_at": "2026-12-02T07:15:02.444Z",
-    "eligible_observations": 2,
-    "eligible_core": 2,
+    "scanned_today": 8,
+    "leagues_today": 5,
+    "last_scan_completed_at": "2026-12-03T09:04:44.636Z",
+    "eligible_observations": 0,
+    "eligible_core": 0,
     "eligible_value": 0,
-    "settled_paper_samples": 208,
-    "settled_paper_roi_pct": 7.6
+    "settled_paper_samples": 209,
+    "settled_paper_roi_pct": 8.1
   },
-  "shortlist": [
-    {
-      "id": "tipsaudit-20986:TIPSAUDIT_VALUE_1X2",
-      "kind": "EXPERIMENTAL_OBSERVATION_NOT_REAL",
-      "match": "Real Sociedad - Real Madrid",
-      "league": "La Liga",
-      "kickoff": "2026-12-02T18:00:00+00:00",
-      "market": "1X2",
-      "selection": "Away",
-      "category": "CORE",
-      "reference_odds": 1.45,
-      "reference_bookmaker": "1xBet",
-      "external_fair_odds": 1.42,
-      "external_benchmark_probability_pct": 70.4,
-      "external_reference_gap_pct": 2.11,
-      "relative_screening_score": 51,
-      "captured_at": "2026-12-02T07:15:02.444Z",
-      "reference_link": "https://tipsaudit.com/match/20986/real-sociedad-vs-real-madrid-2026-12-02",
-      "source": "TipsAudit public pre-match paper signals",
-      "source_is_independent_model": false,
-      "why": [
-        "Quota osservata 1.45 contro quota equa 1.42 stimata dalla fonte esterna (+ 2.1% di scostamento).",
-        "Dato osservato da 1xBet e registrato prima della partita.",
-        "Non sono stati ancora verificati qui forma, formazioni, assenze e quota Bet365 corrente."
-      ],
-      "cautions": [
-        "CORE/VALUE identifica solo una fascia di quota, non un rischio dimostrato.",
-        "Punteggio 51 = ordinamento tecnico delle osservazioni, non probabilità di vincita.",
-        "Il valore equo deriva dalla stessa fonte della quota: nessun vantaggio indipendente confermato."
-      ],
-      "historical": {
-        "settled": 71,
-        "observed_roi_pct": -7.2,
-        "reliable_edge_validation": false,
-        "meaning": "Retrospettiva descrittiva di un campione ancora piccolo, non previsione."
-      }
-    }
-  ],
-  "alternatives": [
-    {
-      "id": "tipsaudit-21014:TIPSAUDIT_VALUE_1X2",
-      "kind": "EXPERIMENTAL_OBSERVATION_NOT_REAL",
-      "match": "Barcelona - Atletico Madrid",
-      "league": "La Liga",
-      "kickoff": "2026-12-02T20:30:00+00:00",
-      "market": "1X2",
-      "selection": "Home",
-      "category": "CORE",
-      "reference_odds": 1.46,
-      "reference_bookmaker": "1xBet",
-      "external_fair_odds": 1.43,
-      "external_benchmark_probability_pct": 69.9,
-      "external_reference_gap_pct": 2.1,
-      "relative_screening_score": 50,
-      "captured_at": "2026-12-02T07:15:02.444Z",
-      "reference_link": "https://tipsaudit.com/match/21014/barcelona-vs-atletico-madrid-2026-12-02",
-      "source": "TipsAudit public pre-match paper signals",
-      "source_is_independent_model": false,
-      "why": [
-        "Quota osservata 1.46 contro quota equa 1.43 stimata dalla fonte esterna (+ 2.1% di scostamento).",
-        "Dato osservato da 1xBet e registrato prima della partita.",
-        "Non sono stati ancora verificati qui forma, formazioni, assenze e quota Bet365 corrente."
-      ],
-      "cautions": [
-        "CORE/VALUE identifica solo una fascia di quota, non un rischio dimostrato.",
-        "Punteggio 50 = ordinamento tecnico delle osservazioni, non probabilità di vincita.",
-        "Il valore equo deriva dalla stessa fonte della quota: nessun vantaggio indipendente confermato."
-      ],
-      "historical": {
-        "settled": 71,
-        "observed_roi_pct": -7.2,
-        "reliable_edge_validation": false,
-        "meaning": "Retrospettiva descrittiva di un campione ancora piccolo, non previsione."
-      }
-    }
-  ]
+  "shortlist": [],
+  "alternatives": []
 }
