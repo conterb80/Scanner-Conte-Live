@@ -1,7 +1,7 @@
 {
   "schema": "scanner-conte-candidate-review-v1",
   "version": 1,
-  "generated_at": "2026-12-03T09:04:45.334Z",
+  "generated_at": "2026-12-03T09:25:35.786Z",
   "status": "NO_ELIGIBLE_OBSERVATIONS",
   "source_last_check": "2026-12-03T09:04:44.636Z",
   "source_max_age_hours": 36,
