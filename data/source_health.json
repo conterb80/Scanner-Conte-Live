@@ -1,11 +1,11 @@
 {
   "schema": "scanner-conte-source-health-v1",
-  "checked_at": "2026-12-04T22:27:41.899Z",
-  "day": "2026-12-04",
+  "checked_at": "2026-12-05T16:18:58.858Z",
+  "day": "2026-12-05",
   "status": "PARZIALE",
   "calendar": {
     "state": "OK",
-    "last_success": "2026-12-04T22:27:39.813Z",
+    "last_success": "2026-12-05T16:18:57.046Z",
     "upcoming": 83,
     "sources": {
       "espn": {
@@ -16,7 +16,7 @@
         "requests": 2,
         "ok": 2,
         "failed": 0,
-        "fixtures": 15
+        "fixtures": 7
       },
       "thesportsdb": {
         "requests": 2,
@@ -28,19 +28,19 @@
   },
   "quotes": {
     "state": "NO_ELIGIBLE_PRICES",
-    "last_check": "2026-12-04T15:58:15.497Z",
-    "scanned_matches": 29,
+    "last_check": "2026-12-05T15:39:28.694Z",
+    "scanned_matches": 50,
     "eligible_quotes": 0,
     "provider": "TipsAudit — quote fonte esterna, non Bet365 live"
   },
   "results": {
     "state": "OK",
-    "last_check": "2026-12-04T21:28:13.215Z",
+    "last_check": "2026-12-05T04:19:24.230Z",
     "scope": "Campionati ESPN coperti, non copertura universale"
   },
   "football_data": {
     "state": "SNAPSHOT_AVAILABLE",
-    "last_check": "2026-12-02T13:06:41.299Z",
+    "last_check": "2026-12-05T00:54:45.300Z",
     "scope": "CSV massimo due aggiornamenti settimanali, quote non live"
   },
   "ia_local": {
