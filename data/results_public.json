@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-results-public-v1",
-  "checked_at": "2026-12-04T21:28:13.215Z",
+  "checked_at": "2026-12-05T04:19:24.230Z",
   "source": "ESPN public scoreboard + verified official match reports",
   "coverage": {
     "leagues": [
@@ -17,9 +17,9 @@
       "por.1"
     ],
     "days": [
-      "20261202",
       "20261203",
-      "20261204"
+      "20261204",
+      "20261205"
     ],
     "queries": 33,
     "succeeded": 33,
@@ -3835,6 +3835,76 @@
       "away_goals": 0,
       "source": "ESPN public scoreboard",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401899511/sampdoria-pisa",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-fra.1-401876378",
+      "kickoff": "2026-12-04T19:45:00.000Z",
+      "status": "FT",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "home": "Toulouse",
+      "away": "Paris Saint-Germain",
+      "home_goals": 0,
+      "away_goals": 2,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401876378/paris-saint-germain-toulouse",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-ita.1-401874984",
+      "kickoff": "2026-12-04T19:45:00.000Z",
+      "status": "FT",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "home": "Bologna",
+      "away": "AS Roma",
+      "home_goals": 1,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874984/as-roma-bologna",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.2-401880116",
+      "kickoff": "2026-12-04T20:00:00.000Z",
+      "status": "FT",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "home": "Sheffield United",
+      "away": "West Ham United",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880116/west-ham-united-sheffield-united",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-esp.1-401882786",
+      "kickoff": "2026-12-04T20:00:00.000Z",
+      "status": "FT",
+      "league": "LaLiga",
+      "league_code": "esp.1",
+      "home": "Alavés",
+      "away": "Espanyol",
+      "home_goals": 2,
+      "away_goals": 2,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882786/espanyol-alaves",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-por.1-401885376",
+      "kickoff": "2026-12-04T20:15:00.000Z",
+      "status": "FT",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "home": "Sporting CP",
+      "away": "Maritimo",
+      "home_goals": 3,
+      "away_goals": 2,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885376/maritimo-sporting-cp",
       "verification": "espn_scoreboard"
     }
   ]
