@@ -5093,6 +5093,13 @@
       "status": "SOURCE_STALE",
       "source_commit": null,
       "observations": []
+    },
+    {
+      "generated_at": "2026-12-05T02:31:55.067Z",
+      "scope_day": "2026-12-05",
+      "status": "SOURCE_STALE",
+      "source_commit": null,
+      "observations": []
     }
   ],
   "records": [
@@ -6715,7 +6722,7 @@
     "settled": 72,
     "virtual_roi": 5.69
   },
-  "last_snapshot_at": "2026-12-04T23:31:15.749Z",
+  "last_snapshot_at": "2026-12-05T02:31:55.067Z",
   "last_result_check_at": "2026-12-03T21:34:01.755Z",
   "result_note": "Fonte e verifica indipendente riportate per ciascun esito quando disponibili. Le quote sono riferimenti, non Bet365 live. Nessun dato REAL del telefono."
 }
