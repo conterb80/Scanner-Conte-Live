@@ -7,10 +7,10 @@
   "history_quality": "Quote fotografate prima dell’inizio. Controllo su campione, non sistema validato.",
   "stats": {
     "total": 418,
-    "pending": 16,
-    "won": 198,
+    "pending": 15,
+    "won": 199,
     "lost": 204,
-    "pnl": -49.85
+    "pnl": -49.12
   },
   "records": [
     {
@@ -8482,13 +8482,15 @@
       "odds": 1.73,
       "market_probability_pct": 54.83,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.73,
+      "score": "2-1",
       "captured_at": "2026-12-05T00:54:45.300Z",
-      "settled_at": null,
+      "settled_at": "2026-12-07T20:44:33.602Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401875011/sassuolo-venezia"
     },
     {
       "id": "fd-I1-20261207-fiorentina-cagliari:FAVORITA_1X2_CONTROLLO",
@@ -9092,6 +9094,6 @@
     }
   ],
   "last_result_check": "2026-10-25T19:55:52.287Z",
-  "last_open_result_check": "2026-12-07T01:10:52.225Z",
+  "last_open_result_check": "2026-12-07T20:44:33.602Z",
   "last_verified_result_audit": "2026-11-10T10:18:49.596Z"
 }
