@@ -1,9 +1,9 @@
 {
   "schema": "scanner-conte-real-watch-today-v1",
-  "generated_at": "2026-12-08T08:10:56.561Z",
+  "generated_at": "2026-12-08T18:30:20.495Z",
   "scope_day": "2026-12-08",
-  "status": "SOURCE_STALE",
-  "source_last_check": "2026-12-06T15:41:03.133Z",
+  "status": "NO_OBSERVATIONS",
+  "source_last_check": "2026-12-08T18:30:19.435Z",
   "generated_candidates": 0,
   "methodology": "Selezione automatica prepartita fra osservazioni LAB forward 1X2; ranking basato su quota e benchmark della stessa fonte. Nessuna stima xG indipendente: non considerare queste candidate value verificate.",
   "bet365_quotes_available": false,

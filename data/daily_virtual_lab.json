@@ -8447,9 +8447,29 @@
       "created": 0,
       "source": "TipsAudit",
       "test_only": true
+    },
+    {
+      "day": "2026-12-08",
+      "checked_at": "2026-12-08T18:30:19.435Z",
+      "source_generated_at": "2026-12-08T18:30:19+00:00",
+      "scanned_predictions": 13,
+      "source_total_predictions": 279,
+      "scope_day": "2026-12-08",
+      "scope_timezone": "Europe/Rome",
+      "scanned_unique_matches": 13,
+      "scanned_league_counts": {
+        "Championship": 8,
+        "UEFA Champions League": 4,
+        "Serie B": 1
+      },
+      "scanned_league_total": 3,
+      "eligible_actionable": 0,
+      "created": 0,
+      "source": "TipsAudit",
+      "test_only": true
     }
   ],
-  "last_check": "2026-12-06T15:41:03.133Z",
+  "last_check": "2026-12-08T18:30:19.435Z",
   "stats": {
     "total": 213,
     "pending": 1,
