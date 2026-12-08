@@ -7,10 +7,10 @@
   "history_quality": "Quote fotografate prima dell’inizio. Controllo su campione, non sistema validato.",
   "stats": {
     "total": 418,
-    "pending": 15,
-    "won": 199,
+    "pending": 12,
+    "won": 202,
     "lost": 204,
-    "pnl": -49.12
+    "pnl": -46.92
   },
   "records": [
     {
@@ -8504,13 +8504,15 @@
       "odds": 1.67,
       "market_probability_pct": 56.9,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.67,
+      "score": "3-1",
       "captured_at": "2026-12-05T00:54:45.300Z",
-      "settled_at": null,
+      "settled_at": "2026-12-08T08:10:56.310Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina"
     },
     {
       "id": "fd-I1-20261207-fiorentina-cagliari:OVER25_CONTROLLO",
@@ -8524,13 +8526,15 @@
       "odds": 1.73,
       "market_probability_pct": 54.83,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.73,
+      "score": "3-1",
       "captured_at": "2026-12-05T00:54:45.300Z",
-      "settled_at": null,
+      "settled_at": "2026-12-08T08:10:56.310Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401875107/cagliari-fiorentina"
     },
     {
       "id": "fd-I2-20261205-cesena-carrarese:OVER25_CONTROLLO",
@@ -9084,16 +9088,18 @@
       "odds": 1.8,
       "market_probability_pct": 52.63,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.8,
+      "score": "6-1",
       "captured_at": "2026-12-05T00:54:45.300Z",
-      "settled_at": null,
+      "settled_at": "2026-12-08T08:10:56.310Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401882778/malaga-sevilla"
     }
   ],
   "last_result_check": "2026-10-25T19:55:52.287Z",
-  "last_open_result_check": "2026-12-07T20:44:33.602Z",
+  "last_open_result_check": "2026-12-08T08:10:56.310Z",
   "last_verified_result_audit": "2026-11-10T10:18:49.596Z"
 }
