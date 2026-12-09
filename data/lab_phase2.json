@@ -4247,7 +4247,7 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401880112/watford-birmingham-city"
     }
   ],
-  "updated_at": "2026-12-09T10:11:05.957Z",
+  "updated_at": "2026-12-09T10:11:23.917Z",
   "stats": {
     "records": 13,
     "settled": 0,
@@ -4257,7 +4257,7 @@
     "uniform_brier": null
   },
   "last_run": {
-    "created": 13,
+    "created": 0,
     "settled": 0,
     "insufficient_training": 28,
     "feeds_recent": true,
