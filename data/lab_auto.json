@@ -7,10 +7,10 @@
   "history_quality": "Quote fotografate prima dell’inizio. Controllo su campione, non sistema validato.",
   "stats": {
     "total": 431,
-    "pending": 14,
-    "won": 209,
-    "lost": 208,
-    "pnl": -45.67
+    "pending": 3,
+    "won": 214,
+    "lost": 214,
+    "pnl": -47.01
   },
   "records": [
     {
@@ -9141,13 +9141,15 @@
       "odds": 2.1,
       "market_probability_pct": 45.17,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "2-0",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401880103/stoke-city-lincoln-city"
     },
     {
       "id": "fd-E1-20261209-preston-portsmouth:OVER25_CONTROLLO",
@@ -9161,13 +9163,15 @@
       "odds": 2.1,
       "market_probability_pct": 45.17,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "0-1",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401880102/portsmouth-preston-north-end"
     },
     {
       "id": "fd-E1-20261209-southampton-burnley:FAVORITA_1X2_CONTROLLO",
@@ -9181,13 +9185,15 @@
       "odds": 1.65,
       "market_probability_pct": 57.46,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "1-1",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401880101/burnley-southampton"
     },
     {
       "id": "fd-E2-20261210-leicester-sheffieldweds:FAVORITA_1X2_CONTROLLO",
@@ -9221,13 +9227,15 @@
       "odds": 1.71,
       "market_probability_pct": 54.28,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.71,
+      "score": "1-0",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899503/us-avellino-hellas-verona"
     },
     {
       "id": "fd-I2-20261209-verona-avellino:OVER25_CONTROLLO",
@@ -9241,13 +9249,15 @@
       "odds": 1.8,
       "market_probability_pct": 52.63,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "1-0",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899503/us-avellino-hellas-verona"
     },
     {
       "id": "fd-I2-20261209-arezzo-cesena:OVER25_CONTROLLO",
@@ -9261,13 +9271,15 @@
       "odds": 2.15,
       "market_probability_pct": 43.72,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 1.15,
+      "score": "2-1",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899509/cesena-arezzo"
     },
     {
       "id": "fd-I2-20261209-catanzaro-virtusentella:FAVORITA_1X2_CONTROLLO",
@@ -9281,13 +9293,15 @@
       "odds": 2.1,
       "market_probability_pct": 44.17,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 1.1,
+      "score": "3-1",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899505/virtus-entella-catanzaro"
     },
     {
       "id": "fd-I2-20261209-catanzaro-virtusentella:OVER25_CONTROLLO",
@@ -9301,13 +9315,15 @@
       "odds": 2,
       "market_probability_pct": 47.37,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 1,
+      "score": "3-1",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899505/virtus-entella-catanzaro"
     },
     {
       "id": "fd-I2-20261209-empoli-sudtirol:OVER25_CONTROLLO",
@@ -9321,13 +9337,15 @@
       "odds": 2.08,
       "market_probability_pct": 45.41,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "0-2",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899504/sudtirol-empoli"
     },
     {
       "id": "fd-I2-20261209-palermo-cremonese:FAVORITA_1X2_CONTROLLO",
@@ -9341,13 +9359,15 @@
       "odds": 1.79,
       "market_probability_pct": 51.42,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "lost",
+      "pnl": -1,
+      "score": "2-2",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899501/cremonese-palermo"
     },
     {
       "id": "fd-I2-20261209-palermo-cremonese:OVER25_CONTROLLO",
@@ -9361,16 +9381,18 @@
       "odds": 1.7,
       "market_probability_pct": 55.26,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.7,
+      "score": "2-2",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-09T22:24:23.033Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "ESPN public scoreboard",
+      "settlement_reference": "https://www.espn.com/soccer/match/_/gameId/401899501/cremonese-palermo"
     }
   ],
   "last_result_check": "2026-10-25T19:55:52.287Z",
-  "last_open_result_check": "2026-12-08T08:10:56.310Z",
+  "last_open_result_check": "2026-12-09T22:24:23.033Z",
   "last_verified_result_audit": "2026-11-10T10:18:49.596Z"
 }
