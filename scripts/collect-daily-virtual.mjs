@@ -49,6 +49,9 @@ export function recordObservation(prior,rec){
  return prior;
 }
 async function main(){
+ console.log('PHASE 1 ARCHIVED 2026-12-09: no new virtual observations. Phase 2 runs separately.');
+ return;
+
  const capturedAt=new Date().toISOString(),today=fmtDay(capturedAt);
  const store=await load(PATH,{schema:'scanner-conte-daily-virtual-v1',version:1,
   description:'Test forward 1X2 separati; quote osservate prima del calcio d’inizio, non puntate REAL.',
