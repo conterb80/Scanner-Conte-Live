@@ -1,1175 +1,167 @@
 {
   "schema": "scanner-conte-football-data-future-v1",
-  "generated_at": "2026-12-05T00:54:45.300Z",
+  "generated_at": "2026-12-09T01:18:44.523Z",
   "warning": "Quote pubblicate nel CSV come snapshot, mai considerate live o verificate su Bet365.",
   "fixture_source": "https://www.football-data.co.uk/fixtures.csv",
   "fixtures": [
     {
-      "id": "fd-D1-2026-12-05-augsburg-fckoln",
-      "home": "Augsburg",
-      "away": "FC Koln",
-      "kickoff": "2026-12-05T14:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
+      "id": "fd-E1-2026-12-09-derby-bristolcity",
+      "home": "Derby",
+      "away": "Bristol City",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "league": "Championship",
+      "source_code": "E1",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
       "odds": {
-        "1": 2,
-        "2": 3.3,
-        "X": 4,
-        "Over 2.5": 1.44,
-        "Under 2.5": 2.75
-      }
-    },
-    {
-      "id": "fd-D1-2026-12-05-freiburg-hoffenheim",
-      "home": "Freiburg",
-      "away": "Hoffenheim",
-      "kickoff": "2026-12-05T14:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.85,
-        "2": 3.9,
-        "X": 3.9,
-        "Over 2.5": 1.53,
-        "Under 2.5": 2.5
-      }
-    },
-    {
-      "id": "fd-D1-2026-12-05-leverkusen-mgladbach",
-      "home": "Leverkusen",
-      "away": "M'gladbach",
-      "kickoff": "2026-12-05T14:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.29,
-        "2": 7.5,
-        "X": 6.5,
-        "Over 2.5": 1.3,
-        "Under 2.5": 3.5
-      }
-    },
-    {
-      "id": "fd-D1-2026-12-05-rbleipzig-mainz",
-      "home": "RB Leipzig",
-      "away": "Mainz",
-      "kickoff": "2026-12-05T14:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.53,
-        "2": 5,
-        "X": 5,
-        "Over 2.5": 1.33,
-        "Under 2.5": 3.4
-      }
-    },
-    {
-      "id": "fd-D1-2026-12-05-unionberlin-hamburg",
-      "home": "Union Berlin",
-      "away": "Hamburg",
-      "kickoff": "2026-12-05T14:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.45,
-        "2": 2.8,
-        "X": 3.4,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
-      }
-    },
-    {
-      "id": "fd-D1-2026-12-05-einfrankfurt-werderbremen",
-      "home": "Ein Frankfurt",
-      "away": "Werder Bremen",
-      "kickoff": "2026-12-05T17:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2,
-        "2": 3.3,
-        "X": 3.8,
-        "Over 2.5": 1.44,
-        "Under 2.5": 2.75
-      }
-    },
-    {
-      "id": "fd-D1-2026-12-06-schalke04-dortmund",
-      "home": "Schalke 04",
-      "away": "Dortmund",
-      "kickoff": "2026-12-06T14:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 5,
-        "2": 1.62,
-        "X": 4.33,
-        "Over 2.5": 1.57,
-        "Under 2.5": 2.38
-      }
-    },
-    {
-      "id": "fd-D1-2026-12-06-elversberg-stuttgart",
-      "home": "Elversberg",
-      "away": "Stuttgart",
-      "kickoff": "2026-12-06T16:30:00.000Z",
-      "league": "Bundesliga 2",
-      "source_code": "D1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3.6,
-        "2": 1.83,
-        "X": 4.33,
-        "Over 2.5": 1.36,
-        "Under 2.5": 3.2
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-05-chelsea-liverpool",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "kickoff": "2026-12-05T12:30:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3.4,
-        "2": 2,
-        "X": 3.8,
-        "Over 2.5": 1.5,
-        "Under 2.5": 2.63
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-05-astonvilla-crystalpalace",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.65,
-        "2": 5,
-        "X": 4.2,
-        "Over 2.5": 1.57,
-        "Under 2.5": 2.38
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-05-bournemouth-hull",
-      "home": "Bournemouth",
-      "away": "Hull",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.4,
-        "2": 7,
-        "X": 5,
-        "Over 2.5": 1.62,
-        "Under 2.5": 2.3
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-05-leeds-ipswich",
-      "home": "Leeds",
-      "away": "Ipswich",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.45,
-        "2": 6.25,
-        "X": 4.75,
-        "Over 2.5": 1.73,
-        "Under 2.5": 2.1
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-05-manunited-coventry",
-      "home": "Man United",
-      "away": "Coventry",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.5,
-        "2": 5.5,
-        "X": 4.75,
-        "Over 2.5": 1.44,
-        "Under 2.5": 2.75
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-05-nottmforest-brighton",
-      "home": "Nott'm Forest",
-      "away": "Brighton",
-      "kickoff": "2026-12-05T17:30:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3,
-        "2": 2.38,
-        "X": 3.4,
+        "1": 2.5,
+        "2": 2.75,
+        "X": 3.25,
         "Over 2.5": 1.91,
         "Under 2.5": 1.91
       }
     },
     {
-      "id": "fd-E0-2026-12-05-brentford-mancity",
-      "home": "Brentford",
-      "away": "Man City",
-      "kickoff": "2026-12-05T20:00:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3.4,
-        "2": 1.95,
-        "X": 4,
-        "Over 2.5": 1.53,
-        "Under 2.5": 2.5
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-06-everton-fulham",
-      "home": "Everton",
-      "away": "Fulham",
-      "kickoff": "2026-12-06T14:00:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.35,
-        "2": 3.1,
-        "X": 3.3,
-        "Over 2.5": 1.91,
-        "Under 2.5": 1.91
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-06-newcastle-sunderland",
-      "home": "Newcastle",
-      "away": "Sunderland",
-      "kickoff": "2026-12-06T14:00:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.73,
-        "2": 4.33,
-        "X": 3.9,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
-      }
-    },
-    {
-      "id": "fd-E0-2026-12-06-tottenham-arsenal",
-      "home": "Tottenham",
-      "away": "Arsenal",
-      "kickoff": "2026-12-06T16:30:00.000Z",
-      "league": "Premier League",
-      "source_code": "E0",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 4.1,
-        "2": 1.91,
-        "X": 3.5,
-        "Over 2.5": 1.91,
-        "Under 2.5": 1.91
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-bolton-blackburn",
-      "home": "Bolton",
-      "away": "Blackburn",
-      "kickoff": "2026-12-05T12:30:00.000Z",
+      "id": "fd-E1-2026-12-09-lincoln-stoke",
+      "home": "Lincoln",
+      "away": "Stoke",
+      "kickoff": "2026-12-09T19:45:00.000Z",
       "league": "Championship",
       "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.3,
-        "2": 2.9,
-        "X": 3.5,
-        "Over 2.5": 1.73,
-        "Under 2.5": 2.1
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-bristolcity-swansea",
-      "home": "Bristol City",
-      "away": "Swansea",
-      "kickoff": "2026-12-05T12:30:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.6,
-        "2": 2.6,
-        "X": 3.4,
-        "Over 2.5": 1.91,
-        "Under 2.5": 1.91
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-middlesbrough-derby",
-      "home": "Middlesbrough",
-      "away": "Derby",
-      "kickoff": "2026-12-05T12:30:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.22,
-        "2": 12,
-        "X": 6,
-        "Over 2.5": 1.44,
-        "Under 2.5": 2.75
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-watford-millwall",
-      "home": "Watford",
-      "away": "Millwall",
-      "kickoff": "2026-12-05T12:30:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3,
-        "2": 2.3,
-        "X": 3.5,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-cardiff-lincoln",
-      "home": "Cardiff",
-      "away": "Lincoln",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.73,
-        "2": 4.1,
-        "X": 4.2,
-        "Over 2.5": 1.5,
-        "Under 2.5": 2.63
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-charlton-birmingham",
-      "home": "Charlton",
-      "away": "Birmingham",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 4,
-        "2": 1.91,
-        "X": 3.5,
-        "Over 2.5": 1.91,
-        "Under 2.5": 1.91
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-norwich-wrexham",
-      "home": "Norwich",
-      "away": "Wrexham",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.75,
-        "2": 4.33,
-        "X": 3.8,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-portsmouth-westbrom",
-      "home": "Portsmouth",
-      "away": "West Brom",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
       "odds": {
         "1": 3.1,
         "2": 2.3,
-        "X": 3.3,
-        "Over 2.5": 2.1,
-        "Under 2.5": 1.73
-      }
-    },
-    {
-      "id": "fd-E1-2026-12-05-stoke-qpr",
-      "home": "Stoke",
-      "away": "QPR",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "Championship",
-      "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.5,
-        "2": 2.8,
         "X": 3.25,
         "Over 2.5": 2.1,
         "Under 2.5": 1.73
       }
     },
     {
-      "id": "fd-E1-2026-12-05-wolves-southampton",
-      "home": "Wolves",
-      "away": "Southampton",
-      "kickoff": "2026-12-05T15:00:00.000Z",
+      "id": "fd-E1-2026-12-09-preston-portsmouth",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "kickoff": "2026-12-09T19:45:00.000Z",
       "league": "Championship",
       "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
       "odds": {
-        "1": 1.8,
-        "2": 4,
-        "X": 3.9,
-        "Over 2.5": 1.73,
-        "Under 2.5": 2.1
+        "1": 3,
+        "2": 2.38,
+        "X": 3.25,
+        "Over 2.5": 2.1,
+        "Under 2.5": 1.73
       }
     },
     {
-      "id": "fd-E1-2026-12-06-burnley-preston",
-      "home": "Burnley",
-      "away": "Preston",
-      "kickoff": "2026-12-06T12:00:00.000Z",
+      "id": "fd-E1-2026-12-09-southampton-burnley",
+      "home": "Southampton",
+      "away": "Burnley",
+      "kickoff": "2026-12-09T20:00:00.000Z",
       "league": "Championship",
       "source_code": "E1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
       "odds": {
-        "1": 1.67,
-        "2": 4.5,
-        "X": 3.9,
-        "Over 2.5": 1.67,
-        "Under 2.5": 2.2
-      }
-    },
-    {
-      "id": "fd-E2-2026-12-05-peterboro-oxford",
-      "home": "Peterboro",
-      "away": "Oxford",
-      "kickoff": "2026-12-05T15:00:00.000Z",
-      "league": "League One",
-      "source_code": "E2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.7,
-        "2": 2.3,
-        "X": 3.7,
-        "Over 2.5": 1.53,
-        "Under 2.5": 2.4
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-05-lille-auxerre",
-      "home": "Lille",
-      "away": "Auxerre",
-      "kickoff": "2026-12-05T16:15:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.48,
-        "2": 7,
-        "X": 4.1,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-05-lens-lehavre",
-      "home": "Lens",
-      "away": "Le Havre",
-      "kickoff": "2026-12-05T19:45:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.33,
-        "2": 8.5,
-        "X": 5.25,
-        "Over 2.5": 1.44,
-        "Under 2.5": 2.75
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-05-monaco-angers",
-      "home": "Monaco",
-      "away": "Angers",
-      "kickoff": "2026-12-05T19:45:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.27,
-        "2": 10,
-        "X": 6,
-        "Over 2.5": 1.5,
-        "Under 2.5": 2.63
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-05-parisfc-lemans",
-      "home": "Paris FC",
-      "away": "Le Mans",
-      "kickoff": "2026-12-05T19:45:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.45,
-        "2": 6.5,
-        "X": 4.5,
-        "Over 2.5": 1.62,
-        "Under 2.5": 2.3
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-05-strasbourg-lorient",
-      "home": "Strasbourg",
-      "away": "Lorient",
-      "kickoff": "2026-12-05T19:45:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2,
-        "2": 3.75,
-        "X": 3.4,
-        "Over 2.5": 2,
-        "Under 2.5": 1.8
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-06-troyes-lyon",
-      "home": "Troyes",
-      "away": "Lyon",
-      "kickoff": "2026-12-06T14:00:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3.8,
-        "2": 1.9,
-        "X": 3.6,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-06-rennes-brest",
-      "home": "Rennes",
-      "away": "Brest",
-      "kickoff": "2026-12-06T16:15:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2,
-        "2": 3.5,
-        "X": 3.75,
-        "Over 2.5": 1.67,
-        "Under 2.5": 2.2
-      }
-    },
-    {
-      "id": "fd-F1-2026-12-06-marseille-nice",
-      "home": "Marseille",
-      "away": "Nice",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "league": "Ligue 1",
-      "source_code": "F1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.95,
-        "2": 3.6,
-        "X": 3.8,
-        "Over 2.5": 1.5,
-        "Under 2.5": 2.63
-      }
-    },
-    {
-      "id": "fd-I1-2026-12-05-monza-como",
-      "home": "Monza",
-      "away": "Como",
-      "kickoff": "2026-12-05T14:00:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 7.5,
-        "2": 1.4,
-        "X": 4.75,
-        "Over 2.5": 1.5,
-        "Under 2.5": 2.63
-      }
-    },
-    {
-      "id": "fd-I1-2026-12-05-frosinone-inter",
-      "home": "Frosinone",
-      "away": "Inter",
-      "kickoff": "2026-12-05T17:00:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 5.25,
-        "2": 1.5,
-        "X": 5,
-        "Over 2.5": 1.25,
-        "Under 2.5": 4
-      }
-    },
-    {
-      "id": "fd-I1-2026-12-05-napoli-lecce",
-      "home": "Napoli",
-      "away": "Lecce",
-      "kickoff": "2026-12-05T19:45:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.33,
-        "2": 7,
-        "X": 5.75,
-        "Over 2.5": 1.57,
-        "Under 2.5": 2.38
-      }
-    },
-    {
-      "id": "fd-I1-2026-12-06-genoa-torino",
-      "home": "Genoa",
-      "away": "Torino",
-      "kickoff": "2026-12-06T11:30:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.2,
-        "2": 3.6,
-        "X": 3.1,
-        "Over 2.5": 2.3,
-        "Under 2.5": 1.62
-      }
-    },
-    {
-      "id": "fd-I1-2026-12-06-lazio-atalanta",
-      "home": "Lazio",
-      "away": "Atalanta",
-      "kickoff": "2026-12-06T14:00:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.95,
-        "2": 3.6,
-        "X": 3.8,
-        "Over 2.5": 1.5,
-        "Under 2.5": 2.63
-      }
-    },
-    {
-      "id": "fd-I1-2026-12-06-juventus-udinese",
-      "home": "Juventus",
-      "away": "Udinese",
-      "kickoff": "2026-12-06T17:00:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.42,
-        "2": 7.5,
-        "X": 4.5,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
-      }
-    },
-    {
-      "id": "fd-I1-2026-12-06-milan-parma",
-      "home": "Milan",
-      "away": "Parma",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.22,
-        "2": 11,
-        "X": 7,
+        "1": 1.65,
+        "2": 4.75,
+        "X": 4.2,
         "Over 2.5": 1.53,
         "Under 2.5": 2.5
       }
     },
     {
-      "id": "fd-I1-2026-12-07-venezia-sassuolo",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "kickoff": "2026-12-07T17:30:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
+      "id": "fd-E2-2026-12-10-leicester-sheffieldweds",
+      "home": "Leicester",
+      "away": "Sheffield Weds",
+      "kickoff": "2026-12-10T20:00:00.000Z",
+      "league": "League One",
+      "source_code": "E2",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
       "odds": {
-        "1": 2.2,
-        "2": 3.25,
-        "X": 3.4,
-        "Over 2.5": 1.73,
-        "Under 2.5": 2.1
+        "1": 1.7,
+        "2": 4.1,
+        "X": 4.2,
+        "Over 2.5": 1.5,
+        "Under 2.5": 2.5
       }
     },
     {
-      "id": "fd-I1-2026-12-07-fiorentina-cagliari",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "kickoff": "2026-12-07T19:45:00.000Z",
-      "league": "Serie A",
-      "source_code": "I1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.67,
-        "2": 5.25,
-        "X": 3.8,
-        "Over 2.5": 1.73,
-        "Under 2.5": 2.1
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-05-cesena-carrarese",
-      "home": "Cesena",
-      "away": "Carrarese",
-      "kickoff": "2026-12-05T14:00:00.000Z",
+      "id": "fd-I2-2026-12-09-verona-avellino",
+      "home": "Verona",
+      "away": "Avellino",
+      "kickoff": "2026-12-09T18:00:00.000Z",
       "league": "Serie B",
       "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
       "odds": {
-        "1": 2.25,
+        "1": 1.71,
+        "2": 4.5,
+        "X": 3.7,
+        "Over 2.5": 1.8,
+        "Under 2.5": 2
+      }
+    },
+    {
+      "id": "fd-I2-2026-12-09-arezzo-cesena",
+      "home": "Arezzo",
+      "away": "Cesena",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "league": "Serie B",
+      "source_code": "I2",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
+      "odds": {
+        "1": 3,
+        "2": 2.33,
+        "X": 3.2,
+        "Over 2.5": 2.15,
+        "Under 2.5": 1.67
+      }
+    },
+    {
+      "id": "fd-I2-2026-12-09-catanzaro-virtusentella",
+      "home": "Catanzaro",
+      "away": "Virtus Entella",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "league": "Serie B",
+      "source_code": "I2",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
+      "odds": {
+        "1": 2.1,
         "2": 3.4,
-        "X": 3,
+        "X": 3.25,
+        "Over 2.5": 2,
+        "Under 2.5": 1.8
+      }
+    },
+    {
+      "id": "fd-I2-2026-12-09-empoli-sudtirol",
+      "home": "Empoli",
+      "away": "Sudtirol",
+      "kickoff": "2026-12-09T19:00:00.000Z",
+      "league": "Serie B",
+      "source_code": "I2",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
+      "odds": {
+        "1": 2.4,
+        "2": 2.87,
+        "X": 3.1,
         "Over 2.5": 2.08,
         "Under 2.5": 1.73
       }
     },
     {
-      "id": "fd-I2-2026-12-05-mantova-ascoli",
-      "home": "Mantova",
-      "away": "Ascoli",
-      "kickoff": "2026-12-05T14:00:00.000Z",
+      "id": "fd-I2-2026-12-09-palermo-cremonese",
+      "home": "Palermo",
+      "away": "Cremonese",
+      "kickoff": "2026-12-09T19:00:00.000Z",
       "league": "Serie B",
       "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
+      "snapshot_at": "2026-12-09T01:18:44.523Z",
       "odds": {
-        "1": 1.9,
-        "2": 3.7,
-        "X": 3.5,
-        "Over 2.5": 1.67,
-        "Under 2.5": 2.15
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-05-modena-arezzo",
-      "home": "Modena",
-      "away": "Arezzo",
-      "kickoff": "2026-12-05T14:00:00.000Z",
-      "league": "Serie B",
-      "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.37,
-        "2": 7.5,
-        "X": 4.33,
-        "Over 2.5": 1.73,
-        "Under 2.5": 2.08
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-05-padova-vicenza",
-      "home": "Padova",
-      "away": "Vicenza",
-      "kickoff": "2026-12-05T16:15:00.000Z",
-      "league": "Serie B",
-      "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.3,
-        "2": 3,
-        "X": 3.25,
-        "Over 2.5": 2,
-        "Under 2.5": 1.8
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-05-juvestabia-benevento",
-      "home": "Juve Stabia",
-      "away": "Benevento",
-      "kickoff": "2026-12-05T18:30:00.000Z",
-      "league": "Serie B",
-      "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3.2,
-        "2": 2.15,
-        "X": 3.3,
-        "Over 2.5": 1.95,
-        "Under 2.5": 1.85
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-06-avellino-sudtirol",
-      "home": "Avellino",
-      "away": "Sudtirol",
-      "kickoff": "2026-12-06T14:00:00.000Z",
-      "league": "Serie B",
-      "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.71,
-        "2": 4.75,
-        "X": 3.5,
-        "Over 2.5": 1.9,
-        "Under 2.5": 1.9
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-06-cremonese-catanzaro",
-      "home": "Cremonese",
-      "away": "Catanzaro",
-      "kickoff": "2026-12-06T14:00:00.000Z",
-      "league": "Serie B",
-      "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.71,
-        "2": 4.75,
+        "1": 1.79,
+        "2": 4,
         "X": 3.6,
-        "Over 2.5": 1.85,
-        "Under 2.5": 1.95
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-06-verona-palermo",
-      "home": "Verona",
-      "away": "Palermo",
-      "kickoff": "2026-12-06T16:15:00.000Z",
-      "league": "Serie B",
-      "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.15,
-        "2": 3.1,
-        "X": 3.5,
-        "Over 2.5": 1.73,
-        "Under 2.5": 2.08
-      }
-    },
-    {
-      "id": "fd-I2-2026-12-06-virtusentella-empoli",
-      "home": "Virtus Entella",
-      "away": "Empoli",
-      "kickoff": "2026-12-06T18:30:00.000Z",
-      "league": "Serie B",
-      "source_code": "I2",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.05,
-        "2": 3.5,
-        "X": 3.25,
-        "Over 2.5": 2.05,
-        "Under 2.5": 1.75
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-05-willemii-feyenoord",
-      "home": "Willem II",
-      "away": "Feyenoord",
-      "kickoff": "2026-12-05T15:30:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 12,
-        "2": 1.2,
-        "X": 7,
-        "Over 2.5": 1.33,
-        "Under 2.5": 3.4
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-05-spartarotterdam-nijmegen",
-      "home": "Sparta Rotterdam",
-      "away": "Nijmegen",
-      "kickoff": "2026-12-05T17:45:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 3.2,
-        "2": 2,
-        "X": 4.1,
-        "Over 2.5": 1.4,
-        "Under 2.5": 2.88
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-05-azalkmaar-psveindhoven",
-      "home": "AZ Alkmaar",
-      "away": "PSV Eindhoven",
-      "kickoff": "2026-12-05T19:00:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.9,
-        "2": 2.25,
-        "X": 3.8,
-        "Over 2.5": 1.36,
-        "Under 2.5": 3.1
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-05-forsittard-zwolle",
-      "home": "For Sittard",
-      "away": "Zwolle",
-      "kickoff": "2026-12-05T20:00:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.15,
-        "2": 3.2,
-        "X": 3.6,
-        "Over 2.5": 1.67,
-        "Under 2.5": 2.15
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-06-heerenveen-cambuur",
-      "home": "Heerenveen",
-      "away": "Cambuur",
-      "kickoff": "2026-12-06T11:15:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.6,
-        "2": 5,
-        "X": 4.5,
-        "Over 2.5": 1.33,
-        "Under 2.5": 3.4
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-06-ajax-utrecht",
-      "home": "Ajax",
-      "away": "Utrecht",
-      "kickoff": "2026-12-06T13:30:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.33,
-        "2": 8,
-        "X": 5.5,
-        "Over 2.5": 1.33,
-        "Under 2.5": 3.4
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-06-goaheadeagles-twente",
-      "home": "Go Ahead Eagles",
-      "away": "Twente",
-      "kickoff": "2026-12-06T13:30:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 4.75,
-        "2": 1.6,
-        "X": 4.5,
-        "Over 2.5": 1.36,
-        "Under 2.5": 3.1
-      }
-    },
-    {
-      "id": "fd-N1-2026-12-06-denhaag-excelsior",
-      "home": "Den Haag",
-      "away": "Excelsior",
-      "kickoff": "2026-12-06T15:45:00.000Z",
-      "league": "Eredivisie",
-      "source_code": "N1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.35,
-        "2": 2.88,
-        "X": 3.6,
-        "Over 2.5": 1.67,
-        "Under 2.5": 2.15
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-05-santander-lacoruna",
-      "home": "Santander",
-      "away": "La Coruna",
-      "kickoff": "2026-12-05T13:00:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.35,
-        "2": 2.8,
-        "X": 3.7,
-        "Over 2.5": 1.53,
-        "Under 2.5": 2.5
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-05-vallecano-levante",
-      "home": "Vallecano",
-      "away": "Levante",
-      "kickoff": "2026-12-05T15:15:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.75,
-        "2": 4.5,
-        "X": 3.8,
-        "Over 2.5": 1.73,
+        "Over 2.5": 1.7,
         "Under 2.5": 2.1
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-05-villarreal-sociedad",
-      "home": "Villarreal",
-      "away": "Sociedad",
-      "kickoff": "2026-12-05T17:30:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.75,
-        "2": 3.9,
-        "X": 4.33,
-        "Over 2.5": 1.4,
-        "Under 2.5": 3
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-05-barcelona-celta",
-      "home": "Barcelona",
-      "away": "Celta",
-      "kickoff": "2026-12-05T20:00:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.13,
-        "2": 15,
-        "X": 9,
-        "Over 2.5": 1.25,
-        "Under 2.5": 4
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-06-osasuna-elche",
-      "home": "Osasuna",
-      "away": "Elche",
-      "kickoff": "2026-12-06T13:00:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2,
-        "2": 3.6,
-        "X": 3.5,
-        "Over 2.5": 2.1,
-        "Under 2.5": 1.73
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-06-athbilbao-realmadrid",
-      "home": "Ath Bilbao",
-      "away": "Real Madrid",
-      "kickoff": "2026-12-06T15:15:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 5,
-        "2": 1.57,
-        "X": 4.5,
-        "Over 2.5": 1.5,
-        "Under 2.5": 2.63
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-06-getafe-valencia",
-      "home": "Getafe",
-      "away": "Valencia",
-      "kickoff": "2026-12-06T17:30:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 2.45,
-        "2": 3.25,
-        "X": 2.9,
-        "Over 2.5": 2.75,
-        "Under 2.5": 1.44
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-06-athmadrid-betis",
-      "home": "Ath Madrid",
-      "away": "Betis",
-      "kickoff": "2026-12-06T20:00:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.62,
-        "2": 4.75,
-        "X": 4.33,
-        "Over 2.5": 1.53,
-        "Under 2.5": 2.5
-      }
-    },
-    {
-      "id": "fd-SP1-2026-12-07-sevilla-malaga",
-      "home": "Sevilla",
-      "away": "Malaga",
-      "kickoff": "2026-12-07T20:00:00.000Z",
-      "league": "LaLiga",
-      "source_code": "SP1",
-      "snapshot_at": "2026-12-05T00:54:45.300Z",
-      "odds": {
-        "1": 1.42,
-        "2": 7.5,
-        "X": 4.5,
-        "Over 2.5": 1.8,
-        "Under 2.5": 2
       }
     }
   ]
