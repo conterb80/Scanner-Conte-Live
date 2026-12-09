@@ -235,7 +235,8 @@ async function main(){
     Date.parse(iso)<Date.now()+6*86400000&&LEAGUES.includes(r.Div);
  });
  const unique=new Set(),picks=[];
- for(const row of future){
+ // Phase 1 archived: keep source calendar and closing results, stop creating new virtual records.
+ for(const row of []){
   const kickoff=kickoffISO(row);if(!kickoff)continue;
   const k=key(gameDate(row),row.HomeTeam,row.AwayTeam);
   if(unique.has(k))continue;unique.add(k);
