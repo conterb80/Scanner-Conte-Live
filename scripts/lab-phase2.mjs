@@ -11,13 +11,13 @@ const validFT=r=>r.status==='FT'&&validTime(r.kickoff)&&Number.isInteger(r.home_
 const outcome=r=>r.home_goals>r.away_goals?0:r.home_goals===r.away_goals?1:2;
 function probs(rows){let c=[1,1,1];for(const r of rows)c[outcome(r)]++;return c.map(x=>x/(rows.length+3))}
 function brier(p,o){return p.reduce((n,x,i)=>n+(x-Number(i===o))**2,0)}
-function unique(rows){const m=new Map();for(const r of rows){const k=key(r);if(!m.has(k))m.set(k,r);else if(outcome(m.get(k))!==outcome(r))m.set(k,null)}return [...m.values()].filter(Boolean)}
+function unique(rows){const m=new Map();for(const r of rows){const k=key(r);if(!m.has(k))m.set(k,r);else if(m.get(k)&&outcome(m.get(k))!==outcome(r))m.set(k,null)}return [...m.values()].filter(Boolean)}
 function model(league,history){const rows=history.filter(r=>r.league_code===league);return {p:probs(rows),n:rows.length}}
 function run(state,radar,results,now){
  const stamp=new Date(now).toISOString();
  if(state.schema!==SCHEMA||!Array.isArray(state.records)||!Array.isArray(state.history))throw Error('Invalid P2 archive');
  if(!Array.isArray(radar.fixtures)||!Array.isArray(results.fixtures))throw Error('Invalid source');
- const feed=results.fixtures.filter(validFT).filter(r=>Date.parse(r.kickoff)<now);
+ const feed=unique(results.fixtures.filter(validFT).filter(r=>Date.parse(r.kickoff)<now));
  const old=new Map(state.history.map(r=>[key(r),r]));
  for(const r of feed){const k=key(r);if(!old.has(k))old.set(k,{id:r.id,home:r.home,away:r.away,kickoff:r.kickoff,league_code:r.league_code,home_goals:r.home_goals,away_goals:r.away_goals,status:'FT',observed_at:stamp,source_url:r.source_url||null});}
  state.history=[...old.values()];
