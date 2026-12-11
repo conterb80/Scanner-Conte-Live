@@ -1,13 +1,13 @@
 {
   "schema": "scanner-conte-candidate-review-v1",
   "version": 1,
-  "generated_at": "2026-12-11T02:45:21.580Z",
+  "generated_at": "2026-12-11T23:33:47.118Z",
   "status": "SOURCE_STALE",
   "source_last_check": "2026-12-08T18:30:19.435Z",
   "source_max_age_hours": 36,
   "scope": "Solo partite della giornata corrente Europe/Rome, con osservazioni registrate oggi.",
-  "scope_day": "2026-12-11",
-  "allow_manual_real_registration_today": false,
+  "scope_day": "2026-12-12",
+  "allow_manual_real_registration_today": true,
   "market_coverage": [
     "1X2"
   ],
