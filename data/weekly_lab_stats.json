@@ -1,7 +1,7 @@
 {
   "schema": "scanner-conte-weekly-lab-v1",
   "version": 1,
-  "generated_at": "2026-12-09T22:24:23.033Z",
+  "generated_at": "2026-12-12T09:29:29.846Z",
   "timezone": "Europe/Rome",
   "scope": "Solo laboratori pubblici e virtuali: daily e auto. REAL e registri locali esclusi.",
   "retention": "Riepilogo addizionale non distruttivo: gli esperimenti originari restano invariati.",
@@ -13,15 +13,15 @@
       "week_end": "2026-12-13",
       "lab": "auto",
       "total": 17,
-      "pending": 2,
-      "won": 9,
+      "pending": 1,
+      "won": 10,
       "lost": 6,
       "push": 0,
       "void": 0,
-      "settled": 15,
-      "stake_settled": 15,
-      "pnl": 1.59,
-      "roi_pct": 10.6,
+      "settled": 16,
+      "stake_settled": 16,
+      "pnl": 2.5,
+      "roi_pct": 15.6,
       "by_market": [
         {
           "name": "1X2",
@@ -39,15 +39,15 @@
         {
           "name": "OVER_2_5",
           "total": 11,
-          "pending": 1,
-          "won": 6,
+          "pending": 0,
+          "won": 7,
           "lost": 4,
           "push": 0,
           "void": 0,
-          "settled": 10,
-          "stake_settled": 10,
-          "pnl": 1.11,
-          "roi_pct": 11.1
+          "settled": 11,
+          "stake_settled": 11,
+          "pnl": 2.02,
+          "roi_pct": 18.4
         }
       ],
       "by_strategy": [
@@ -67,30 +67,30 @@
         {
           "name": "OVER25_CONTROLLO",
           "total": 11,
-          "pending": 1,
-          "won": 6,
+          "pending": 0,
+          "won": 7,
           "lost": 4,
           "push": 0,
           "void": 0,
-          "settled": 10,
-          "stake_settled": 10,
-          "pnl": 1.11,
-          "roi_pct": 11.1
+          "settled": 11,
+          "stake_settled": 11,
+          "pnl": 2.02,
+          "roi_pct": 18.4
         }
       ],
       "by_odds_band": [
         {
           "name": "1.50-1.99",
           "total": 11,
-          "pending": 2,
-          "won": 6,
+          "pending": 1,
+          "won": 7,
           "lost": 3,
           "push": 0,
           "void": 0,
-          "settled": 9,
-          "stake_settled": 9,
-          "pnl": 1.34,
-          "roi_pct": 14.9
+          "settled": 10,
+          "stake_settled": 10,
+          "pnl": 2.25,
+          "roi_pct": 22.5
         },
         {
           "name": "2.00-2.49",
