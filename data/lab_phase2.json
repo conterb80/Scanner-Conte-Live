@@ -6791,7 +6791,7 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885372/sporting-cp-gil-vicente"
     }
   ],
-  "updated_at": "2026-12-13T01:28:37.379Z",
+  "updated_at": "2026-12-14T01:17:55.685Z",
   "stats": {
     "records": 88,
     "settled": 53,
@@ -6801,11 +6801,11 @@
     "uniform_brier": 0.6666666666666669
   },
   "last_run": {
-    "created": 8,
-    "settled": 35,
+    "created": 0,
+    "settled": 0,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-12T23:02:01.042Z",
-    "results_at": "2026-12-12T23:03:48.363Z"
+    "radar_at": "2026-12-13T22:47:13.129Z",
+    "results_at": "2026-12-13T09:58:55.324Z"
   }
 }
