@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-results-public-v1",
-  "checked_at": "2026-12-14T04:22:50.992Z",
+  "checked_at": "2026-12-15T03:34:13.216Z",
   "source": "ESPN public scoreboard + verified official match reports",
   "coverage": {
     "leagues": [
@@ -17,9 +17,9 @@
       "por.1"
     ],
     "days": [
-      "20261212",
       "20261213",
-      "20261214"
+      "20261214",
+      "20261215"
     ],
     "queries": 33,
     "succeeded": 33,
@@ -56,62 +56,6 @@
       "source": "CD Tenerife (official postponement notice)",
       "source_url": "https://www.clubdeportivotenerife.es/noticias/aplazado-el-cd-tenerife-fc-andorra-de-este-domingo",
       "verification": "official"
-    },
-    {
-      "id": "espn-esp.2-401883110",
-      "kickoff": "2026-11-23T19:30:00.000Z",
-      "status": "FT",
-      "league": "LaLiga Hypermotion",
-      "league_code": "esp.2",
-      "home": "Ceuta",
-      "away": "Almería",
-      "home_goals": 2,
-      "away_goals": 3,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883110/almeria-ceuta",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-ita.1-401875009",
-      "kickoff": "2026-11-23T19:45:00.000Z",
-      "status": "FT",
-      "league": "Serie A",
-      "league_code": "ita.1",
-      "home": "Monza",
-      "away": "Fiorentina",
-      "home_goals": 3,
-      "away_goals": 0,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875009/fiorentina-monza",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-eng.1-401879237",
-      "kickoff": "2026-11-23T20:00:00.000Z",
-      "status": "FT",
-      "league": "Premier League",
-      "league_code": "eng.1",
-      "home": "Brentford",
-      "away": "Everton",
-      "home_goals": 4,
-      "away_goals": 0,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879237/everton-brentford",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-esp.1-401882802",
-      "kickoff": "2026-11-23T20:00:00.000Z",
-      "status": "FT",
-      "league": "LaLiga",
-      "league_code": "esp.1",
-      "home": "Levante",
-      "away": "Elche",
-      "home_goals": 1,
-      "away_goals": 1,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882802/elche-levante",
-      "verification": "espn_scoreboard"
     },
     {
       "id": "espn-ita.2-401899536",
@@ -5011,6 +4955,90 @@
       "away_goals": 2,
       "source": "ESPN public scoreboard",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885369/estrela-fc-porto",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-ita.1-401875032",
+      "kickoff": "2026-12-14T17:30:00.000Z",
+      "status": "FT",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "home_goals": 3,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875032/genoa-atalanta",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-esp.2-401882289",
+      "kickoff": "2026-12-14T19:30:00.000Z",
+      "status": "FT",
+      "league": "LaLiga Hypermotion",
+      "league_code": "esp.2",
+      "home": "Eldense",
+      "away": "FC Andorra",
+      "home_goals": 1,
+      "away_goals": 2,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882289/fc-andorra-eldense",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-ita.1-401874783",
+      "kickoff": "2026-12-14T19:45:00.000Z",
+      "status": "FT",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "home": "Juventus",
+      "away": "Monza",
+      "home_goals": 1,
+      "away_goals": 2,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874783/monza-juventus",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-eng.1-401879205",
+      "kickoff": "2026-12-14T20:00:00.000Z",
+      "status": "FT",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "home": "Hull City",
+      "away": "Tottenham Hotspur",
+      "home_goals": 2,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879205/tottenham-hotspur-hull-city",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-esp.1-401882772",
+      "kickoff": "2026-12-14T20:00:00.000Z",
+      "status": "FT",
+      "league": "LaLiga",
+      "league_code": "esp.1",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "home_goals": 1,
+      "away_goals": 1,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882772/celta-vigo-espanyol",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-por.1-401885368",
+      "kickoff": "2026-12-14T20:15:00.000Z",
+      "status": "FT",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "home": "Benfica",
+      "away": "Braga",
+      "home_goals": 3,
+      "away_goals": 2,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885368/braga-benfica",
       "verification": "espn_scoreboard"
     }
   ]
