@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-16T02:54:33.822Z",
+  "generated_at": "2026-12-16T17:55:04.380Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -8,13 +8,13 @@
   "source_status": {
     "espn_requests_ok": 39,
     "espn_requests_failed": 0,
-    "football_data_snapshot_at": "2026-12-12T09:29:25.990Z",
+    "football_data_snapshot_at": "2026-12-16T07:23:11.602Z",
     "additional_sources": {
       "openligadb": {
         "requests": 2,
         "ok": 2,
         "failed": 0,
-        "fixtures": 3
+        "fixtures": 11
       },
       "thesportsdb": {
         "requests": 2,
@@ -25,10 +25,11 @@
     }
   },
   "stats": {
-    "matches": 17,
+    "matches": 25,
     "days": {
       "2026-12-16": 9,
-      "2026-12-18": 8
+      "2026-12-18": 8,
+      "2026-12-19": 8
     },
     "with_historical_snapshot": 0
   },
@@ -270,6 +271,118 @@
       "odds": null,
       "quote_status": "NOT_AVAILABLE",
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
+    },
+    {
+      "id": "openliga-83753",
+      "home": "FC St. Pauli",
+      "away": "Hertha BSC",
+      "match": "FC St. Pauli – Hertha BSC",
+      "kickoff": "2026-12-19T12:00:00.000Z",
+      "league": "2. Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl2",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83765",
+      "home": "Karlsruher SC",
+      "away": "Dynamo Dresden",
+      "match": "Karlsruher SC – Dynamo Dresden",
+      "kickoff": "2026-12-19T12:00:00.000Z",
+      "league": "2. Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl2",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83752",
+      "home": "VfL Wolfsburg",
+      "away": "DSC Arminia Bielefeld",
+      "match": "VfL Wolfsburg – DSC Arminia Bielefeld",
+      "kickoff": "2026-12-19T12:00:00.000Z",
+      "league": "2. Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl2",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83278",
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Köln",
+      "match": "1. FSV Mainz 05 – 1. FC Köln",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83275",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "match": "Bayer 04 Leverkusen – Eintracht Frankfurt",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83277",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "match": "FC Augsburg – SC Paderborn 07",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83281",
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "match": "SV 07 Elversberg – Hamburger SV",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83274",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "match": "RB Leipzig – Borussia Dortmund",
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
     }
   ]
 }
