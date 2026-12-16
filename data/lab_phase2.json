@@ -7646,7 +7646,7 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885368/braga-benfica"
     }
   ],
-  "updated_at": "2026-12-15T06:58:37.301Z",
+  "updated_at": "2026-12-16T04:30:21.980Z",
   "stats": {
     "records": 88,
     "settled": 88,
@@ -7657,10 +7657,10 @@
   },
   "last_run": {
     "created": 0,
-    "settled": 35,
+    "settled": 0,
     "insufficient_training": 9,
     "feeds_recent": true,
-    "radar_at": "2026-12-15T03:31:31.720Z",
-    "results_at": "2026-12-15T03:34:13.216Z"
+    "radar_at": "2026-12-16T02:54:33.822Z",
+    "results_at": "2026-12-16T02:55:37.731Z"
   }
 }
