@@ -2,15 +2,15 @@
   "schema": "scanner-conte-lab-v1",
   "version": "0.4",
   "status": "pilot",
-  "last_run": "2026-12-12T09:29:25.990Z",
+  "last_run": "2026-12-16T07:23:11.602Z",
   "last_fixture_snapshot": "2026-10-25T19:38:17.694Z",
   "history_quality": "Quote fotografate prima dell’inizio. Controllo su campione, non sistema validato.",
   "stats": {
     "total": 431,
-    "pending": 2,
-    "won": 215,
+    "pending": 1,
+    "won": 216,
     "lost": 214,
-    "pnl": -46.1
+    "pnl": -45.4
   },
   "records": [
     {
@@ -9208,13 +9208,14 @@
       "odds": 1.7,
       "market_probability_pct": 54.96,
       "stake_virtual": 1,
-      "status": "pending",
-      "pnl": null,
-      "score": null,
+      "status": "won",
+      "pnl": 0.7,
+      "score": "2-0",
       "captured_at": "2026-12-09T01:18:44.523Z",
-      "settled_at": null,
+      "settled_at": "2026-12-16T07:23:16.807Z",
       "origin": "Football-Data fixture CSV observed before kickoff",
-      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato."
+      "note": "Quote di riferimento rilevate in anticipo; disponibilita non garantita e valore atteso non dimostrato.",
+      "settlement_source": "Football-Data.co.uk FT (matched by date and both teams)"
     },
     {
       "id": "fd-I2-20261209-verona-avellino:FAVORITA_1X2_CONTROLLO",
