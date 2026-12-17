@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-17T14:15:49.504Z",
+  "generated_at": "2026-12-17T19:41:57.242Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -14,7 +14,7 @@
         "requests": 2,
         "ok": 2,
         "failed": 0,
-        "fixtures": 15
+        "fixtures": 18
       },
       "thesportsdb": {
         "requests": 2,
@@ -25,11 +25,11 @@
     }
   },
   "stats": {
-    "matches": 60,
+    "matches": 63,
     "days": {
       "2026-12-18": 8,
       "2026-12-19": 49,
-      "2026-12-20": 3
+      "2026-12-20": 6
     },
     "with_historical_snapshot": 0
   },
@@ -869,6 +869,48 @@
       "league": "2. Bundesliga (OpenLigaDB)",
       "source": "OpenLigaDB · calendario gratuito",
       "source_code": "openliga-bl2",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83276",
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "match": "SC Freiburg – VfB Stuttgart",
+      "kickoff": "2026-12-20T14:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83279",
+      "home": "1. FC Union Berlin",
+      "away": "TSG Hoffenheim",
+      "match": "1. FC Union Berlin – TSG Hoffenheim",
+      "kickoff": "2026-12-20T16:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
+      "source_url": "https://www.openligadb.de/",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE"
+    },
+    {
+      "id": "openliga-83280",
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "match": "FC Schalke 04 – Borussia Mönchengladbach",
+      "kickoff": "2026-12-20T18:30:00.000Z",
+      "league": "Bundesliga (OpenLigaDB)",
+      "source": "OpenLigaDB · calendario gratuito",
+      "source_code": "openliga-bl1",
       "source_url": "https://www.openligadb.de/",
       "market": "NESSUNA QUOTA LIVE",
       "odds": null,
