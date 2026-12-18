@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-results-public-v1",
-  "checked_at": "2026-12-17T22:47:42.586Z",
+  "checked_at": "2026-12-18T02:16:35.683Z",
   "source": "ESPN public scoreboard + verified official match reports",
   "coverage": {
     "leagues": [
@@ -17,9 +17,9 @@
       "por.1"
     ],
     "days": [
-      "20261215",
       "20261216",
-      "20261217"
+      "20261217",
+      "20261218"
     ],
     "queries": 33,
     "succeeded": 33,
