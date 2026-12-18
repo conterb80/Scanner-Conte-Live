@@ -1,32 +1,32 @@
 {
   "schema": "scanner-conte-historical-baselines-v1",
-  "calculated_at": "2026-12-16T07:23:11.602Z",
+  "calculated_at": "2026-12-18T21:55:12.327Z",
   "provider": "Football-Data.co.uk historical CSV",
   "kind": "RETROSPECTIVE_ONLY",
   "disclaimer": "Analisi storica esplorativa con quote archiviate. Non sono test registrati prima delle partite, non sono giocate reali e non dimostrano un vantaggio futuro.",
   "methodology": "Regole fisse del LAB: favorite 1X2 quota 1,45-2,10 e Over 2,5 quota 1,60-2,20. Una puntata virtuale teorica di 1 euro per selezione. Nessuna commissione. Segmentazione temporale 70/30 descrittiva, NON validazione fuori campione.",
-  "source_completed_matches": 1485,
-  "retrospective_selections": 1723,
+  "source_completed_matches": 1488,
+  "retrospective_selections": 1726,
   "by_strategy": {
     "FAVORITA_1X2_CONTROLLO": {
       "all": {
-        "tests": 765,
+        "tests": 766,
         "wins": 399,
-        "losses": 366,
-        "win_rate_pct": 52.16,
-        "virtual_stake_eur": 765,
-        "virtual_pnl_eur": -59.46,
-        "roi_pct": -7.77,
+        "losses": 367,
+        "win_rate_pct": 52.09,
+        "virtual_stake_eur": 766,
+        "virtual_pnl_eur": -60.46,
+        "roi_pct": -7.89,
         "mean_odds": 1.79
       },
       "early_70pct": {
-        "tests": 535,
+        "tests": 536,
         "wins": 290,
-        "losses": 245,
-        "win_rate_pct": 54.21,
-        "virtual_stake_eur": 535,
-        "virtual_pnl_eur": -19.11,
-        "roi_pct": -3.57,
+        "losses": 246,
+        "win_rate_pct": 54.1,
+        "virtual_stake_eur": 536,
+        "virtual_pnl_eur": -20.11,
+        "roi_pct": -3.75,
         "mean_odds": 1.79
       },
       "recent_30pct": {
@@ -42,23 +42,23 @@
     },
     "OVER25_CONTROLLO": {
       "all": {
-        "tests": 958,
-        "wins": 505,
-        "losses": 453,
+        "tests": 960,
+        "wins": 506,
+        "losses": 454,
         "win_rate_pct": 52.71,
-        "virtual_stake_eur": 958,
-        "virtual_pnl_eur": -36.34,
-        "roi_pct": -3.79,
+        "virtual_stake_eur": 960,
+        "virtual_pnl_eur": -36.44,
+        "roi_pct": -3.8,
         "mean_odds": 1.85
       },
       "early_70pct": {
-        "tests": 670,
-        "wins": 367,
-        "losses": 303,
-        "win_rate_pct": 54.78,
-        "virtual_stake_eur": 670,
-        "virtual_pnl_eur": 5.69,
-        "roi_pct": 0.85,
+        "tests": 672,
+        "wins": 368,
+        "losses": 304,
+        "win_rate_pct": 54.76,
+        "virtual_stake_eur": 672,
+        "virtual_pnl_eur": 5.36,
+        "roi_pct": 0.8,
         "mean_odds": 1.86
       },
       "recent_30pct": {
@@ -67,8 +67,8 @@
         "losses": 150,
         "win_rate_pct": 47.92,
         "virtual_stake_eur": 288,
-        "virtual_pnl_eur": -42.03,
-        "roi_pct": -14.59,
+        "virtual_pnl_eur": -41.8,
+        "roi_pct": -14.51,
         "mean_odds": 1.83
       }
     }
@@ -142,23 +142,23 @@
     },
     "E2": {
       "FAVORITA_1X2_CONTROLLO": {
-        "tests": 122,
+        "tests": 123,
         "wins": 62,
-        "losses": 60,
-        "win_rate_pct": 50.82,
-        "virtual_stake_eur": 122,
-        "virtual_pnl_eur": -12.9,
-        "roi_pct": -10.57,
+        "losses": 61,
+        "win_rate_pct": 50.41,
+        "virtual_stake_eur": 123,
+        "virtual_pnl_eur": -13.9,
+        "roi_pct": -11.3,
         "mean_odds": 1.78
       },
       "OVER25_CONTROLLO": {
-        "tests": 170,
-        "wins": 89,
-        "losses": 81,
-        "win_rate_pct": 52.35,
-        "virtual_stake_eur": 170,
-        "virtual_pnl_eur": -12.36,
-        "roi_pct": -7.27,
+        "tests": 172,
+        "wins": 90,
+        "losses": 82,
+        "win_rate_pct": 52.33,
+        "virtual_stake_eur": 172,
+        "virtual_pnl_eur": -12.46,
+        "roi_pct": -7.24,
         "mean_odds": 1.8
       }
     },
