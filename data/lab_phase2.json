@@ -3089,6 +3089,227 @@
       ],
       "status": "pending",
       "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.1-401874836",
+      "home": "Fiorentina",
+      "away": "Bologna",
+      "league": "Italia Serie A",
+      "source_code": "ita.1",
+      "kickoff": "2026-12-20T11:30:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 40,
+      "probabilities": [
+        0.5116279069767442,
+        0.2558139534883721,
+        0.23255813953488372
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-esp.2-401882287",
+      "home": "Albacete",
+      "away": "Mallorca",
+      "league": "Segunda División",
+      "source_code": "esp.2",
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 47,
+      "probabilities": [
+        0.46,
+        0.34,
+        0.2
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-esp.1-401882759",
+      "home": "Rayo Vallecano",
+      "away": "Málaga",
+      "league": "LaLiga",
+      "source_code": "esp.1",
+      "kickoff": "2026-12-20T13:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 43,
+      "probabilities": [
+        0.32608695652173914,
+        0.2826086956521739,
+        0.391304347826087
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-eng.1-401878739",
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "league": "Premier League",
+      "source_code": "eng.1",
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 50,
+      "probabilities": [
+        0.41509433962264153,
+        0.3584905660377358,
+        0.22641509433962265
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899486",
+      "home": "Catanzaro",
+      "away": "Arezzo",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 60,
+      "probabilities": [
+        0.5079365079365079,
+        0.2698412698412698,
+        0.2222222222222222
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-eng.1-401879198",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "league": "Premier League",
+      "source_code": "eng.1",
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 50,
+      "probabilities": [
+        0.41509433962264153,
+        0.3584905660377358,
+        0.22641509433962265
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-eng.1-401878738",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "source_code": "eng.1",
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 50,
+      "probabilities": [
+        0.41509433962264153,
+        0.3584905660377358,
+        0.22641509433962265
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.1-401874785",
+      "home": "Torino",
+      "away": "Cagliari",
+      "league": "Italia Serie A",
+      "source_code": "ita.1",
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 40,
+      "probabilities": [
+        0.5116279069767442,
+        0.2558139534883721,
+        0.23255813953488372
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.1-401875118",
+      "home": "Venezia",
+      "away": "Monza",
+      "league": "Italia Serie A",
+      "source_code": "ita.1",
+      "kickoff": "2026-12-20T14:00:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 40,
+      "probabilities": [
+        0.5116279069767442,
+        0.2558139534883721,
+        0.23255813953488372
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ger.1-401884697",
+      "home": "SC Freiburg",
+      "away": "VfB Stuttgart",
+      "league": "Bundesliga",
+      "source_code": "ger.1",
+      "kickoff": "2026-12-20T14:30:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 37,
+      "probabilities": [
+        0.45,
+        0.225,
+        0.325
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-esp.1-401882764",
+      "home": "Celta Vigo",
+      "away": "Atlético Madrid",
+      "league": "LaLiga",
+      "source_code": "esp.1",
+      "kickoff": "2026-12-20T15:15:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 43,
+      "probabilities": [
+        0.32608695652173914,
+        0.2826086956521739,
+        0.391304347826087
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-esp.2-401883080",
+      "home": "Tenerife",
+      "away": "Real Oviedo",
+      "league": "Segunda División",
+      "source_code": "esp.2",
+      "kickoff": "2026-12-20T15:15:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 47,
+      "probabilities": [
+        0.46,
+        0.34,
+        0.2
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-por.1-401885361",
+      "home": "C.D. Nacional",
+      "away": "Moreirense",
+      "league": "Primeira Liga",
+      "source_code": "por.1",
+      "kickoff": "2026-12-20T15:30:00.000Z",
+      "captured_at": "2026-12-18T15:55:09.857Z",
+      "training_n": 27,
+      "probabilities": [
+        0.43333333333333335,
+        0.3,
+        0.26666666666666666
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
     }
   ],
   "history": [
@@ -8445,11 +8666,11 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885368/braga-benfica"
     }
   ],
-  "updated_at": "2026-12-17T23:47:53.397Z",
+  "updated_at": "2026-12-18T15:55:09.857Z",
   "stats": {
-    "records": 135,
+    "records": 148,
     "settled": 88,
-    "pending": 47,
+    "pending": 60,
     "history": 446,
     "mean_brier": 0.6706084156704922,
     "uniform_brier": 0.6666666666666659
@@ -8459,7 +8680,7 @@
     "settled": 0,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-17T19:41:57.242Z",
-    "results_at": "2026-12-17T22:47:42.586Z"
+    "radar_at": "2026-12-18T13:47:06.566Z",
+    "results_at": "2026-12-18T13:49:01.375Z"
   }
 }
