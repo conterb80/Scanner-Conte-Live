@@ -2435,8 +2435,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        0,
+        2
+      ],
+      "brier": 0.8419555555555555,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880088/west-ham-united-birmingham-city"
     },
     {
       "id": "espn-eng.1-401879203",
@@ -2452,8 +2461,17 @@
         0.3584905660377358,
         0.22641509433962265
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        1,
+        4
+      ],
+      "brier": 0.8992524029903881,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-brentford"
     },
     {
       "id": "espn-eng.2-401880087",
@@ -2469,8 +2487,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        1,
+        4
+      ],
+      "brier": 0.8419555555555555,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880087/cardiff-city-bristol-city"
     },
     {
       "id": "espn-eng.2-401880083",
@@ -2486,8 +2513,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.7086222222222222,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880083/charlton-athletic-millwall"
     },
     {
       "id": "espn-eng.2-401880080",
@@ -2503,8 +2539,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.7086222222222222,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880080/preston-north-end-swansea-city"
     },
     {
       "id": "espn-eng.2-401880079",
@@ -2520,8 +2565,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        2
+      ],
+      "brier": 0.4952888888888888,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880079/bolton-wanderers-watford"
     },
     {
       "id": "espn-esp.2-401883082",
@@ -2537,8 +2591,17 @@
         0.34,
         0.2
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        1
+      ],
+      "brier": 0.44720000000000004,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401883082/las-palmas-cd-sabadell"
     },
     {
       "id": "espn-esp.1-401882758",
@@ -2554,8 +2617,17 @@
         0.2826086956521739,
         0.391304347826087
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        4,
+        0
+      ],
+      "brier": 0.6871455576559546,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401882758/racing-santander-sevilla"
     },
     {
       "id": "espn-ita.2-401899488",
@@ -2571,8 +2643,17 @@
         0.2698412698412698,
         0.2222222222222222
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        4,
+        1
+      ],
+      "brier": 0.36432350718065004,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401899488/pisa-benevento"
     },
     {
       "id": "espn-ita.2-401899487",
@@ -2588,8 +2669,17 @@
         0.2698412698412698,
         0.2222222222222222
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.8405139833711263,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401899487/us-avellino-carrarese"
     },
     {
       "id": "espn-ita.2-401899483",
@@ -2605,8 +2695,17 @@
         0.2698412698412698,
         0.2222222222222222
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        1,
+        2
+      ],
+      "brier": 0.9357520786092215,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401899483/mantova-juve-stabia"
     },
     {
       "id": "espn-ita.2-401899481",
@@ -2622,8 +2721,17 @@
         0.2698412698412698,
         0.2222222222222222
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        0
+      ],
+      "brier": 0.36432350718065004,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401899481/cesena-padova"
     },
     {
       "id": "espn-ita.1-401874973",
@@ -2639,8 +2747,17 @@
         0.2558139534883721,
         0.23255813953488372
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        4,
+        1
+      ],
+      "brier": 0.35803136830719307,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401874973/parma-sassuolo"
     },
     {
       "id": "espn-ita.2-401899482",
@@ -2656,8 +2773,17 @@
         0.2698412698412698,
         0.2222222222222222
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        0,
+        1
+      ],
+      "brier": 0.9357520786092215,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401899482/sudtirol-vicenza"
     },
     {
       "id": "espn-ger.1-401884698",
@@ -2673,8 +2799,17 @@
         0.225,
         0.325
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        4,
+        1
+      ],
+      "brier": 0.45875000000000005,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen"
     },
     {
       "id": "espn-ger.1-401884696",
@@ -2690,8 +2825,17 @@
         0.225,
         0.325
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        2
+      ],
+      "brier": 0.45875000000000005,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401884696/sc-paderborn-07-fc-augsburg"
     },
     {
       "id": "espn-ger.1-401884695",
@@ -2707,8 +2851,17 @@
         0.225,
         0.325
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        2,
+        2
+      ],
+      "brier": 0.9087500000000001,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401884695/fc-cologne-mainz"
     },
     {
       "id": "espn-ger.1-401884692",
@@ -2724,8 +2877,17 @@
         0.225,
         0.325
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.9087500000000001,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401884692/hamburg-sv-sv-elversberg"
     },
     {
       "id": "espn-eng.1-401878740",
@@ -2741,8 +2903,17 @@
         0.3584905660377358,
         0.22641509433962265
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.6351014595941618,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401878740/coventry-city-afc-bournemouth"
     },
     {
       "id": "espn-eng.2-401880086",
@@ -2758,8 +2929,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        3,
+        3
+      ],
+      "brier": 0.7086222222222222,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880086/stoke-city-burnley"
     },
     {
       "id": "espn-eng.2-401880085",
@@ -2775,8 +2955,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.7086222222222222,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880085/lincoln-city-derby-county"
     },
     {
       "id": "espn-eng.1-401879201",
@@ -2792,8 +2981,17 @@
         0.3584905660377358,
         0.22641509433962265
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        0
+      ],
+      "brier": 0.5218939124243502,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401879201/fulham-leeds-united"
     },
     {
       "id": "espn-eng.1-401879199",
@@ -2809,8 +3007,17 @@
         0.3584905660377358,
         0.22641509433962265
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        1
+      ],
+      "brier": 0.5218939124243502,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city"
     },
     {
       "id": "espn-eng.2-401880084",
@@ -2826,8 +3033,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        1,
+        0
+      ],
+      "brier": 0.4952888888888888,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880084/portsmouth-middlesbrough"
     },
     {
       "id": "espn-eng.2-401880082",
@@ -2843,8 +3059,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        1
+      ],
+      "brier": 0.4952888888888888,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880082/wolverhampton-wanderers-norwich-city"
     },
     {
       "id": "espn-eng.2-401880081",
@@ -2860,8 +3085,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        2
+      ],
+      "brier": 0.4952888888888888,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880081/blackburn-rovers-southampton"
     },
     {
       "id": "espn-eng.2-401880077",
@@ -2877,8 +3111,17 @@
         0.32,
         0.25333333333333335
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        1
+      ],
+      "brier": 0.4952888888888888,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401880077/queens-park-rangers-wrexham"
     },
     {
       "id": "espn-esp.2-401883083",
@@ -2894,8 +3137,17 @@
         0.34,
         0.2
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        0,
+        2
+      ],
+      "brier": 0.9672000000000002,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401883083/eibar-ceuta"
     },
     {
       "id": "espn-esp.1-401882757",
@@ -2911,8 +3163,17 @@
         0.2826086956521739,
         0.391304347826087
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        0,
+        2
+      ],
+      "brier": 0.5567107750472591,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia"
     },
     {
       "id": "espn-ita.2-401899485",
@@ -2928,8 +3189,17 @@
         0.2698412698412698,
         0.2222222222222222
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        0
+      ],
+      "brier": 0.36432350718065004,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401899485/sampdoria-empoli"
     },
     {
       "id": "espn-ita.1-401875044",
@@ -2945,8 +3215,17 @@
         0.2558139534883721,
         0.23255813953488372
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.8696592752839372,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401875044/como-ac-milan"
     },
     {
       "id": "espn-esp.2-401883084",
@@ -2962,8 +3241,17 @@
         0.34,
         0.2
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        1
+      ],
+      "brier": 0.44720000000000004,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401883084/girona-burgos"
     },
     {
       "id": "espn-eng.1-401879200",
@@ -2979,8 +3267,17 @@
         0.3584905660377358,
         0.22641509433962265
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        1
+      ],
+      "brier": 0.5218939124243502,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401879200/tottenham-hotspur-liverpool"
     },
     {
       "id": "espn-esp.1-401882760",
@@ -2996,8 +3293,17 @@
         0.2826086956521739,
         0.391304347826087
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        1,
+        3
+      ],
+      "brier": 0.5567107750472591,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401882760/villarreal-osasuna"
     },
     {
       "id": "espn-ger.1-401884699",
@@ -3013,8 +3319,17 @@
         0.225,
         0.325
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        0
+      ],
+      "brier": 0.45875000000000005,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401884699/borussia-dortmund-rb-leipzig"
     },
     {
       "id": "espn-esp.2-401882285",
@@ -3030,8 +3345,17 @@
         0.34,
         0.2
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        2,
+        2
+      ],
+      "brier": 0.6871999999999999,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401882285/cordoba-real-sociedad-ii"
     },
     {
       "id": "espn-por.1-401885366",
@@ -3047,8 +3371,17 @@
         0.3,
         0.26666666666666666
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        0,
+        1
+      ],
+      "brier": 0.8155555555555557,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401885366/gil-vicente-alverca"
     },
     {
       "id": "espn-ita.2-401899489",
@@ -3064,8 +3397,17 @@
         0.2698412698412698,
         0.2222222222222222
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        0,
+        2
+      ],
+      "brier": 0.9357520786092215,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401899489/modena-ascoli"
     },
     {
       "id": "espn-ita.1-401874813",
@@ -3081,8 +3423,17 @@
         0.2558139534883721,
         0.23255813953488372
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        0,
+        3
+      ],
+      "brier": 0.916170903190914,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma"
     },
     {
       "id": "espn-esp.2-401883086",
@@ -3098,8 +3449,17 @@
         0.34,
         0.2
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        1,
+        3
+      ],
+      "brier": 0.9672000000000002,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401883086/real-valladolid-almeria"
     },
     {
       "id": "espn-esp.1-401882762",
@@ -3115,8 +3475,17 @@
         0.2826086956521739,
         0.391304347826087
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        0
+      ],
+      "brier": 0.6871455576559546,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-19T23:22:54.701Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401882762/real-sociedad-barcelona"
     },
     {
       "id": "espn-por.1-401885364",
@@ -3590,6 +3959,74 @@
         0.43333333333333335,
         0.3,
         0.26666666666666666
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-por.1-401885360",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "league": "Primeira Liga",
+      "source_code": "por.1",
+      "kickoff": "2026-12-21T18:45:00.000Z",
+      "captured_at": "2026-12-19T23:22:54.701Z",
+      "training_n": 28,
+      "probabilities": [
+        0.41935483870967744,
+        0.2903225806451613,
+        0.2903225806451613
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-esp.2-401883300",
+      "home": "RC Celta Fortuna",
+      "away": "Eldense",
+      "league": "Segunda División",
+      "source_code": "esp.2",
+      "kickoff": "2026-12-21T19:30:00.000Z",
+      "captured_at": "2026-12-19T23:22:54.701Z",
+      "training_n": 52,
+      "probabilities": [
+        0.45454545454545453,
+        0.32727272727272727,
+        0.21818181818181817
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-esp.1-401882765",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "league": "LaLiga",
+      "source_code": "esp.1",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "captured_at": "2026-12-19T23:22:54.701Z",
+      "training_n": 47,
+      "probabilities": [
+        0.34,
+        0.26,
+        0.4
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-por.1-401885362",
+      "home": "FC Famalicao",
+      "away": "FC Porto",
+      "league": "Primeira Liga",
+      "source_code": "por.1",
+      "kickoff": "2026-12-21T20:45:00.000Z",
+      "captured_at": "2026-12-19T23:22:54.701Z",
+      "training_n": 28,
+      "probabilities": [
+        0.41935483870967744,
+        0.2903225806451613,
+        0.2903225806451613
       ],
       "status": "pending",
       "model": "league-frequency-laplace-v1"
@@ -9019,23 +9456,551 @@
       "status": "FT",
       "observed_at": "2026-12-18T23:50:45.267Z",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401880078/sheffield-united-west-bromwich-albion"
+    },
+    {
+      "id": "espn-eng.1-401879203",
+      "home": "Brentford",
+      "away": "Newcastle United",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "league_code": "eng.1",
+      "home_goals": 1,
+      "away_goals": 4,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879203/newcastle-united-brentford"
+    },
+    {
+      "id": "espn-eng.2-401880079",
+      "home": "Watford",
+      "away": "Bolton Wanderers",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 3,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880079/bolton-wanderers-watford"
+    },
+    {
+      "id": "espn-eng.2-401880080",
+      "home": "Swansea City",
+      "away": "Preston North End",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880080/preston-north-end-swansea-city"
+    },
+    {
+      "id": "espn-eng.2-401880083",
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880083/charlton-athletic-millwall"
+    },
+    {
+      "id": "espn-eng.2-401880087",
+      "home": "Bristol City",
+      "away": "Cardiff City",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 1,
+      "away_goals": 4,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880087/cardiff-city-bristol-city"
+    },
+    {
+      "id": "espn-eng.2-401880088",
+      "home": "Birmingham City",
+      "away": "West Ham United",
+      "kickoff": "2026-12-19T12:30:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 0,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880088/west-ham-united-birmingham-city"
+    },
+    {
+      "id": "espn-esp.1-401882758",
+      "home": "Sevilla",
+      "away": "Racing Santander",
+      "kickoff": "2026-12-19T13:00:00.000Z",
+      "league_code": "esp.1",
+      "home_goals": 4,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882758/racing-santander-sevilla"
+    },
+    {
+      "id": "espn-esp.2-401883082",
+      "home": "CD Sabadell",
+      "away": "Las Palmas",
+      "kickoff": "2026-12-19T13:00:00.000Z",
+      "league_code": "esp.2",
+      "home_goals": 2,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883082/las-palmas-cd-sabadell"
+    },
+    {
+      "id": "espn-ita.1-401874973",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "league_code": "ita.1",
+      "home_goals": 4,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874973/parma-sassuolo"
+    },
+    {
+      "id": "espn-ita.2-401899481",
+      "home": "Padova",
+      "away": "Cesena",
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "league_code": "ita.2",
+      "home_goals": 2,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899481/cesena-padova"
+    },
+    {
+      "id": "espn-ita.2-401899482",
+      "home": "Vicenza",
+      "away": "Sudtirol",
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "league_code": "ita.2",
+      "home_goals": 0,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899482/sudtirol-vicenza"
+    },
+    {
+      "id": "espn-ita.2-401899483",
+      "home": "Juve Stabia",
+      "away": "Mantova",
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "league_code": "ita.2",
+      "home_goals": 1,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899483/mantova-juve-stabia"
+    },
+    {
+      "id": "espn-ita.2-401899487",
+      "home": "Carrarese",
+      "away": "US Avellino",
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "league_code": "ita.2",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899487/us-avellino-carrarese"
+    },
+    {
+      "id": "espn-ita.2-401899488",
+      "home": "Benevento",
+      "away": "Pisa",
+      "kickoff": "2026-12-19T14:00:00.000Z",
+      "league_code": "ita.2",
+      "home_goals": 4,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899488/pisa-benevento"
+    },
+    {
+      "id": "espn-ger.1-401884692",
+      "home": "SV Elversberg",
+      "away": "Hamburg SV",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league_code": "ger.1",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884692/hamburg-sv-sv-elversberg"
+    },
+    {
+      "id": "espn-ger.1-401884695",
+      "home": "Mainz",
+      "away": "FC Cologne",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league_code": "ger.1",
+      "home_goals": 2,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884695/fc-cologne-mainz"
+    },
+    {
+      "id": "espn-ger.1-401884696",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league_code": "ger.1",
+      "home_goals": 3,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884696/sc-paderborn-07-fc-augsburg"
+    },
+    {
+      "id": "espn-ger.1-401884698",
+      "home": "Bayer Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "kickoff": "2026-12-19T14:30:00.000Z",
+      "league_code": "ger.1",
+      "home_goals": 4,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884698/eintracht-frankfurt-bayer-leverkusen"
+    },
+    {
+      "id": "espn-eng.1-401878740",
+      "home": "AFC Bournemouth",
+      "away": "Coventry City",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.1",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401878740/coventry-city-afc-bournemouth"
+    },
+    {
+      "id": "espn-eng.1-401879199",
+      "home": "Manchester City",
+      "away": "Hull City",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.1",
+      "home_goals": 2,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879199/hull-city-manchester-city"
+    },
+    {
+      "id": "espn-eng.1-401879201",
+      "home": "Leeds United",
+      "away": "Fulham",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.1",
+      "home_goals": 3,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879201/fulham-leeds-united"
+    },
+    {
+      "id": "espn-eng.2-401880077",
+      "home": "Wrexham",
+      "away": "Queens Park Rangers",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 2,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880077/queens-park-rangers-wrexham"
+    },
+    {
+      "id": "espn-eng.2-401880081",
+      "home": "Southampton",
+      "away": "Blackburn Rovers",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 3,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880081/blackburn-rovers-southampton"
+    },
+    {
+      "id": "espn-eng.2-401880082",
+      "home": "Norwich City",
+      "away": "Wolverhampton Wanderers",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 3,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880082/wolverhampton-wanderers-norwich-city"
+    },
+    {
+      "id": "espn-eng.2-401880084",
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 1,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880084/portsmouth-middlesbrough"
+    },
+    {
+      "id": "espn-eng.2-401880085",
+      "home": "Derby County",
+      "away": "Lincoln City",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880085/lincoln-city-derby-county"
+    },
+    {
+      "id": "espn-eng.2-401880086",
+      "home": "Burnley",
+      "away": "Stoke City",
+      "kickoff": "2026-12-19T15:00:00.000Z",
+      "league_code": "eng.2",
+      "home_goals": 3,
+      "away_goals": 3,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880086/stoke-city-burnley"
+    },
+    {
+      "id": "espn-esp.1-401882757",
+      "home": "Valencia",
+      "away": "Espanyol",
+      "kickoff": "2026-12-19T15:15:00.000Z",
+      "league_code": "esp.1",
+      "home_goals": 0,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882757/espanyol-valencia"
+    },
+    {
+      "id": "espn-esp.2-401883083",
+      "home": "Ceuta",
+      "away": "Eibar",
+      "kickoff": "2026-12-19T15:15:00.000Z",
+      "league_code": "esp.2",
+      "home_goals": 0,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883083/eibar-ceuta"
+    },
+    {
+      "id": "espn-ned.1-401875511",
+      "home": "Excelsior",
+      "away": "AZ Alkmaar",
+      "kickoff": "2026-12-19T15:30:00.000Z",
+      "league_code": "ned.1",
+      "home_goals": 1,
+      "away_goals": 3,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875511/az-alkmaar-excelsior"
+    },
+    {
+      "id": "espn-ita.2-401899485",
+      "home": "Empoli",
+      "away": "Sampdoria",
+      "kickoff": "2026-12-19T16:15:00.000Z",
+      "league_code": "ita.2",
+      "home_goals": 2,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899485/sampdoria-empoli"
+    },
+    {
+      "id": "espn-ita.1-401875044",
+      "home": "AC Milan",
+      "away": "Como",
+      "kickoff": "2026-12-19T17:00:00.000Z",
+      "league_code": "ita.1",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875044/como-ac-milan"
+    },
+    {
+      "id": "espn-eng.1-401879200",
+      "home": "Liverpool",
+      "away": "Tottenham Hotspur",
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "league_code": "eng.1",
+      "home_goals": 2,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879200/tottenham-hotspur-liverpool"
+    },
+    {
+      "id": "espn-esp.1-401882760",
+      "home": "Osasuna",
+      "away": "Villarreal",
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "league_code": "esp.1",
+      "home_goals": 1,
+      "away_goals": 3,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882760/villarreal-osasuna"
+    },
+    {
+      "id": "espn-esp.2-401882285",
+      "home": "Real Sociedad II",
+      "away": "Córdoba",
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "league_code": "esp.2",
+      "home_goals": 2,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882285/cordoba-real-sociedad-ii"
+    },
+    {
+      "id": "espn-esp.2-401883084",
+      "home": "Burgos",
+      "away": "Girona",
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "league_code": "esp.2",
+      "home_goals": 3,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883084/girona-burgos"
+    },
+    {
+      "id": "espn-ger.1-401884699",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "kickoff": "2026-12-19T17:30:00.000Z",
+      "league_code": "ger.1",
+      "home_goals": 2,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401884699/borussia-dortmund-rb-leipzig"
+    },
+    {
+      "id": "espn-ned.1-401875508",
+      "home": "Fortuna Sittard",
+      "away": "Sparta Rotterdam",
+      "kickoff": "2026-12-19T17:45:00.000Z",
+      "league_code": "ned.1",
+      "home_goals": 1,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875508/sparta-rotterdam-fortuna-sittard"
+    },
+    {
+      "id": "espn-por.1-401885366",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "kickoff": "2026-12-19T18:00:00.000Z",
+      "league_code": "por.1",
+      "home_goals": 0,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885366/gil-vicente-alverca"
+    },
+    {
+      "id": "espn-ita.2-401899489",
+      "home": "Ascoli",
+      "away": "Modena",
+      "kickoff": "2026-12-19T18:30:00.000Z",
+      "league_code": "ita.2",
+      "home_goals": 0,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401899489/modena-ascoli"
+    },
+    {
+      "id": "espn-ita.1-401874813",
+      "home": "AS Roma",
+      "away": "Juventus",
+      "kickoff": "2026-12-19T19:45:00.000Z",
+      "league_code": "ita.1",
+      "home_goals": 0,
+      "away_goals": 3,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401874813/juventus-as-roma"
+    },
+    {
+      "id": "espn-esp.1-401882762",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "kickoff": "2026-12-19T20:00:00.000Z",
+      "league_code": "esp.1",
+      "home_goals": 3,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882762/real-sociedad-barcelona"
+    },
+    {
+      "id": "espn-esp.2-401883086",
+      "home": "Almería",
+      "away": "Real Valladolid",
+      "kickoff": "2026-12-19T20:00:00.000Z",
+      "league_code": "esp.2",
+      "home_goals": 1,
+      "away_goals": 3,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883086/real-valladolid-almeria"
+    },
+    {
+      "id": "espn-ned.1-401875510",
+      "home": "FC Utrecht",
+      "away": "Heerenveen",
+      "kickoff": "2026-12-19T20:00:00.000Z",
+      "league_code": "ned.1",
+      "home_goals": 0,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-19T23:22:54.701Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875510/heerenveen-fc-utrecht"
     }
   ],
-  "updated_at": "2026-12-19T15:08:22.309Z",
+  "updated_at": "2026-12-19T23:22:54.701Z",
   "stats": {
-    "records": 162,
-    "settled": 93,
-    "pending": 69,
-    "history": 452,
-    "mean_brier": 0.6735530672865072,
-    "uniform_brier": 0.6666666666666657
+    "records": 166,
+    "settled": 134,
+    "pending": 32,
+    "history": 496,
+    "mean_brier": 0.6689025060479998,
+    "uniform_brier": 0.6666666666666673
   },
   "last_run": {
-    "created": 0,
-    "settled": 0,
+    "created": 4,
+    "settled": 41,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-19T13:10:21.616Z",
-    "results_at": "2026-12-19T13:13:00.066Z"
+    "radar_at": "2026-12-19T19:04:49.064Z",
+    "results_at": "2026-12-19T22:05:04.689Z"
   }
 }
