@@ -9021,7 +9021,7 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401880078/sheffield-united-west-bromwich-albion"
     }
   ],
-  "updated_at": "2026-12-18T23:50:45.267Z",
+  "updated_at": "2026-12-19T15:08:22.309Z",
   "stats": {
     "records": 162,
     "settled": 93,
@@ -9031,11 +9031,11 @@
     "uniform_brier": 0.6666666666666657
   },
   "last_run": {
-    "created": 14,
-    "settled": 5,
+    "created": 0,
+    "settled": 0,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-18T19:43:07.083Z",
-    "results_at": "2026-12-18T22:45:05.984Z"
+    "radar_at": "2026-12-19T13:10:21.616Z",
+    "results_at": "2026-12-19T13:13:00.066Z"
   }
 }
