@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-results-public-v1",
-  "checked_at": "2026-12-20T01:53:39.495Z",
+  "checked_at": "2026-12-20T13:15:56.240Z",
   "source": "ESPN public scoreboard + verified official match reports",
   "coverage": {
     "leagues": [
@@ -56,90 +56,6 @@
       "source": "CD Tenerife (official postponement notice)",
       "source_url": "https://www.clubdeportivotenerife.es/noticias/aplazado-el-cd-tenerife-fc-andorra-de-este-domingo",
       "verification": "official"
-    },
-    {
-      "id": "espn-ned.1-401875538",
-      "kickoff": "2026-11-29T11:15:00.000Z",
-      "status": "FT",
-      "league": "Eredivisie",
-      "league_code": "ned.1",
-      "home": "ADO Den Haag",
-      "away": "FC Utrecht",
-      "home_goals": 3,
-      "away_goals": 4,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875538/fc-utrecht-ado-den-haag",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-ita.1-401875031",
-      "kickoff": "2026-11-29T11:30:00.000Z",
-      "status": "FT",
-      "league": "Serie A",
-      "league_code": "ita.1",
-      "home": "Udinese",
-      "away": "Fiorentina",
-      "home_goals": 1,
-      "away_goals": 0,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875031/fiorentina-udinese",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-eng.1-401879229",
-      "kickoff": "2026-11-29T12:00:00.000Z",
-      "status": "FT",
-      "league": "Premier League",
-      "league_code": "eng.1",
-      "home": "Everton",
-      "away": "Liverpool",
-      "home_goals": 1,
-      "away_goals": 1,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-eng.2-401880128",
-      "kickoff": "2026-11-29T12:00:00.000Z",
-      "status": "FT",
-      "league": "Championship",
-      "league_code": "eng.2",
-      "home": "Swansea City",
-      "away": "Cardiff City",
-      "home_goals": 3,
-      "away_goals": 0,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401880128/cardiff-city-swansea-city",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-esp.1-401882787",
-      "kickoff": "2026-11-29T13:00:00.000Z",
-      "status": "FT",
-      "league": "LaLiga",
-      "league_code": "esp.1",
-      "home": "Valencia",
-      "away": "Osasuna",
-      "home_goals": 1,
-      "away_goals": 1,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882787/osasuna-valencia",
-      "verification": "espn_scoreboard"
-    },
-    {
-      "id": "espn-esp.2-401883103",
-      "kickoff": "2026-11-29T13:00:00.000Z",
-      "status": "FT",
-      "league": "LaLiga Hypermotion",
-      "league_code": "esp.2",
-      "home": "Granada",
-      "away": "Ceuta",
-      "home_goals": 3,
-      "away_goals": 1,
-      "source": "ESPN public scoreboard",
-      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883103/ceuta-granada",
-      "verification": "espn_scoreboard"
     },
     {
       "id": "espn-ned.1-401875534",
@@ -4661,6 +4577,20 @@
       "away_goals": 1,
       "source": "ESPN public scoreboard",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885364/casa-pia-arouca",
+      "verification": "espn_scoreboard"
+    },
+    {
+      "id": "espn-ned.1-401875506",
+      "kickoff": "2026-12-20T11:15:00.000Z",
+      "status": "FT",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "home": "NEC Nijmegen",
+      "away": "ADO Den Haag",
+      "home_goals": 3,
+      "away_goals": 0,
+      "source": "ESPN public scoreboard",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875506/ado-den-haag-nec-nijmegen",
       "verification": "espn_scoreboard"
     }
   ]
