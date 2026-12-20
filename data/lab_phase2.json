@@ -3501,8 +3501,17 @@
         0.3,
         0.26666666666666666
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "X",
+      "score": [
+        1,
+        1
+      ],
+      "brier": 0.7488888888888888,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-20T15:24:58.706Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401885364/casa-pia-arouca"
     },
     {
       "id": "espn-ita.1-401874836",
@@ -9984,23 +9993,47 @@
       "status": "FT",
       "observed_at": "2026-12-19T23:22:54.701Z",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401875510/heerenveen-fc-utrecht"
+    },
+    {
+      "id": "espn-por.1-401885364",
+      "home": "Arouca",
+      "away": "Casa Pia",
+      "kickoff": "2026-12-19T20:30:00.000Z",
+      "league_code": "por.1",
+      "home_goals": 1,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-20T15:24:58.706Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885364/casa-pia-arouca"
+    },
+    {
+      "id": "espn-ned.1-401875506",
+      "home": "NEC Nijmegen",
+      "away": "ADO Den Haag",
+      "kickoff": "2026-12-20T11:15:00.000Z",
+      "league_code": "ned.1",
+      "home_goals": 3,
+      "away_goals": 0,
+      "status": "FT",
+      "observed_at": "2026-12-20T15:24:58.706Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401875506/ado-den-haag-nec-nijmegen"
     }
   ],
-  "updated_at": "2026-12-19T23:22:54.701Z",
+  "updated_at": "2026-12-20T15:24:58.706Z",
   "stats": {
     "records": 166,
-    "settled": 134,
-    "pending": 32,
-    "history": 496,
-    "mean_brier": 0.6689025060479998,
+    "settled": 135,
+    "pending": 31,
+    "history": 498,
+    "mean_brier": 0.6694949977727471,
     "uniform_brier": 0.6666666666666673
   },
   "last_run": {
-    "created": 4,
-    "settled": 41,
+    "created": 0,
+    "settled": 1,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-19T19:04:49.064Z",
-    "results_at": "2026-12-19T22:05:04.689Z"
+    "radar_at": "2026-12-20T13:13:38.877Z",
+    "results_at": "2026-12-20T13:15:56.240Z"
   }
 }
