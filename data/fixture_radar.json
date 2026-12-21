@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-20T19:16:45.092Z",
+  "generated_at": "2026-12-21T16:49:17.282Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -25,99 +25,14 @@
     }
   },
   "stats": {
-    "matches": 17,
+    "matches": 12,
     "days": {
-      "2026-12-20": 5,
       "2026-12-21": 6,
       "2026-12-22": 6
     },
-    "with_historical_snapshot": 4
+    "with_historical_snapshot": 2
   },
   "fixtures": [
-    {
-      "id": "fd-I1-2026-12-20-atalanta-napoli",
-      "home": "Atalanta",
-      "away": "Napoli",
-      "match": "Atalanta – Napoli",
-      "kickoff": "2026-12-20T19:45:00.000Z",
-      "league": "Serie A",
-      "source": "Football-Data.co.uk fixtures CSV",
-      "source_code": "I1",
-      "source_url": "https://www.football-data.co.uk/fixtures.csv",
-      "market": "QUOTE STORICHE (NON LIVE)",
-      "odds": {
-        "1": 2.55,
-        "2": 2.55,
-        "X": 3.75,
-        "Over 2.5": 1.44,
-        "Under 2.5": 2.75
-      },
-      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
-      "quote_snapshot_at": "2026-12-18T21:55:12.327Z"
-    },
-    {
-      "id": "espn-esp.2-401882286",
-      "home": "Castellón",
-      "away": "Granada",
-      "match": "Castellón – Granada",
-      "kickoff": "2026-12-20T20:00:00.000Z",
-      "league": "Segunda División",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "esp.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=esp.2"
-    },
-    {
-      "id": "espn-esp.1-401882763",
-      "home": "Deportivo",
-      "away": "Real Madrid",
-      "match": "Deportivo – Real Madrid",
-      "kickoff": "2026-12-20T20:00:00.000Z",
-      "league": "LaLiga",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "esp.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=esp.1"
-    },
-    {
-      "id": "fd-SP1-2026-12-20-lacoruna-realmadrid",
-      "home": "La Coruna",
-      "away": "Real Madrid",
-      "match": "La Coruna – Real Madrid",
-      "kickoff": "2026-12-20T20:00:00.000Z",
-      "league": "LaLiga",
-      "source": "Football-Data.co.uk fixtures CSV",
-      "source_code": "SP1",
-      "source_url": "https://www.football-data.co.uk/fixtures.csv",
-      "market": "QUOTE STORICHE (NON LIVE)",
-      "odds": {
-        "1": 11,
-        "2": 1.22,
-        "X": 7,
-        "Over 2.5": 1.33,
-        "Under 2.5": 3.4
-      },
-      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
-      "quote_snapshot_at": "2026-12-18T21:55:12.327Z"
-    },
-    {
-      "id": "espn-por.1-401885359",
-      "home": "Santa Clara",
-      "away": "Vitória de Guimaraes",
-      "match": "Santa Clara – Vitória de Guimaraes",
-      "kickoff": "2026-12-20T20:30:00.000Z",
-      "league": "Primeira Liga",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "por.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
-    },
     {
       "id": "espn-por.1-401885360",
       "home": "Rio Ave",
