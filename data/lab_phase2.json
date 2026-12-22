@@ -4229,8 +4229,17 @@
         0.2903225806451613,
         0.2903225806451613
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        2,
+        5
+      ],
+      "brier": 0.7637877211238295,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-22T02:20:39.938Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401885360/benfica-rio-ave"
     },
     {
       "id": "espn-esp.2-401883300",
@@ -4246,8 +4255,17 @@
         0.32727272727272727,
         0.21818181818181817
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        1,
+        3
+      ],
+      "brier": 0.9249586776859504,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-22T02:20:39.938Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401883300/eldense-rc-celta-fortuna"
     },
     {
       "id": "espn-esp.1-401882765",
@@ -4263,8 +4281,17 @@
         0.26,
         0.4
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        2,
+        1
+      ],
+      "brier": 0.6631999999999999,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-22T02:20:39.938Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club"
     },
     {
       "id": "espn-por.1-401885362",
@@ -4280,8 +4307,17 @@
         0.2903225806451613,
         0.2903225806451613
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "2",
+      "score": [
+        3,
+        4
+      ],
+      "brier": 0.7637877211238295,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-22T02:20:39.938Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401885362/fc-porto-fc-famalicao"
     },
     {
       "id": "espn-por.1-401885363",
@@ -10666,23 +10702,83 @@
       "status": "FT",
       "observed_at": "2026-12-21T19:22:21.070Z",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885359/vitoria-de-guimaraes-santa-clara"
+    },
+    {
+      "id": "espn-por.1-401885360",
+      "home": "Rio Ave",
+      "away": "Benfica",
+      "kickoff": "2026-12-21T18:45:00.000Z",
+      "league_code": "por.1",
+      "home_goals": 2,
+      "away_goals": 5,
+      "status": "FT",
+      "observed_at": "2026-12-22T02:20:39.938Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885360/benfica-rio-ave"
+    },
+    {
+      "id": "espn-esp.2-401883300",
+      "home": "RC Celta Fortuna",
+      "away": "Eldense",
+      "kickoff": "2026-12-21T19:30:00.000Z",
+      "league_code": "esp.2",
+      "home_goals": 1,
+      "away_goals": 3,
+      "status": "FT",
+      "observed_at": "2026-12-22T02:20:39.938Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401883300/eldense-rc-celta-fortuna"
+    },
+    {
+      "id": "espn-eng.1-401879202",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "league_code": "eng.1",
+      "home_goals": 0,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-22T02:20:39.938Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401879202/aston-villa-chelsea"
+    },
+    {
+      "id": "espn-esp.1-401882765",
+      "home": "Athletic Club",
+      "away": "Real Betis",
+      "kickoff": "2026-12-21T20:00:00.000Z",
+      "league_code": "esp.1",
+      "home_goals": 2,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-22T02:20:39.938Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401882765/real-betis-athletic-club"
+    },
+    {
+      "id": "espn-por.1-401885362",
+      "home": "FC Famalicao",
+      "away": "FC Porto",
+      "kickoff": "2026-12-21T20:45:00.000Z",
+      "league_code": "por.1",
+      "home_goals": 3,
+      "away_goals": 4,
+      "status": "FT",
+      "observed_at": "2026-12-22T02:20:39.938Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885362/fc-porto-fc-famalicao"
     }
   ],
-  "updated_at": "2026-12-21T19:22:21.070Z",
+  "updated_at": "2026-12-22T02:20:39.938Z",
   "stats": {
     "records": 168,
-    "settled": 162,
-    "pending": 6,
-    "history": 529,
-    "mean_brier": 0.6633964602994499,
-    "uniform_brier": 0.666666666666668
+    "settled": 166,
+    "pending": 2,
+    "history": 534,
+    "mean_brier": 0.6661804860749668,
+    "uniform_brier": 0.6666666666666681
   },
   "last_run": {
     "created": 0,
-    "settled": 1,
+    "settled": 4,
     "insufficient_training": 4,
     "feeds_recent": true,
     "radar_at": "2026-12-21T16:49:17.282Z",
-    "results_at": "2026-12-21T16:50:21.660Z"
+    "results_at": "2026-12-22T01:22:20.863Z"
   }
 }
