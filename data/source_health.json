@@ -1,12 +1,12 @@
 {
   "schema": "scanner-conte-source-health-v1",
-  "checked_at": "2026-12-22T14:56:42.422Z",
+  "checked_at": "2026-12-22T20:49:17.841Z",
   "day": "2026-12-22",
   "status": "PARZIALE",
   "calendar": {
-    "state": "OK",
-    "last_success": "2026-12-22T14:56:39.486Z",
-    "upcoming": 6,
+    "state": "NO_MATCHES",
+    "last_success": "2026-12-22T20:49:16.081Z",
+    "upcoming": 0,
     "sources": {
       "espn": {
         "ok": 39,
@@ -35,7 +35,7 @@
   },
   "results": {
     "state": "OK",
-    "last_check": "2026-12-22T01:22:20.863Z",
+    "last_check": "2026-12-22T14:57:54.512Z",
     "scope": "Campionati ESPN coperti, non copertura universale"
   },
   "football_data": {

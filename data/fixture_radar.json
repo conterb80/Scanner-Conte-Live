@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-22T14:56:39.486Z",
+  "generated_at": "2026-12-22T20:49:16.081Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -25,96 +25,9 @@
     }
   },
   "stats": {
-    "matches": 6,
-    "days": {
-      "2026-12-22": 6
-    },
+    "matches": 0,
+    "days": {},
     "with_historical_snapshot": 0
   },
-  "fixtures": [
-    {
-      "id": "espn-por.1-401885363",
-      "home": "Braga",
-      "away": "Académico de Viseu",
-      "match": "Braga – Académico de Viseu",
-      "kickoff": "2026-12-22T18:45:00.000Z",
-      "league": "Primeira Liga",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "por.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
-    },
-    {
-      "id": "espn-eng.trophy-401936562",
-      "home": "Barnet",
-      "away": "Leicester City",
-      "match": "Barnet – Leicester City",
-      "kickoff": "2026-12-22T19:00:00.000Z",
-      "league": "EFL Trophy",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.trophy",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.trophy"
-    },
-    {
-      "id": "espn-eng.trophy-401936573",
-      "home": "Luton Town",
-      "away": "Crystal Palace U21",
-      "match": "Luton Town – Crystal Palace U21",
-      "kickoff": "2026-12-22T19:00:00.000Z",
-      "league": "EFL Trophy",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.trophy",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.trophy"
-    },
-    {
-      "id": "espn-eng.trophy-401936575",
-      "home": "Notts County",
-      "away": "Blackpool",
-      "match": "Notts County – Blackpool",
-      "kickoff": "2026-12-22T19:00:00.000Z",
-      "league": "EFL Trophy",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.trophy",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.trophy"
-    },
-    {
-      "id": "espn-eng.trophy-401936555",
-      "home": "Wycombe Wanderers",
-      "away": "Arsenal U21",
-      "match": "Wycombe Wanderers – Arsenal U21",
-      "kickoff": "2026-12-22T19:00:00.000Z",
-      "league": "EFL Trophy",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.trophy",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.trophy"
-    },
-    {
-      "id": "espn-por.1-401885358",
-      "home": "Sporting CP",
-      "away": "Estoril",
-      "match": "Sporting CP – Estoril",
-      "kickoff": "2026-12-22T20:45:00.000Z",
-      "league": "Primeira Liga",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "por.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
-    }
-  ]
+  "fixtures": []
 }
