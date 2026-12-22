@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-21T16:49:17.282Z",
+  "generated_at": "2026-12-22T14:56:39.486Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -25,112 +25,13 @@
     }
   },
   "stats": {
-    "matches": 12,
+    "matches": 6,
     "days": {
-      "2026-12-21": 6,
       "2026-12-22": 6
     },
-    "with_historical_snapshot": 2
+    "with_historical_snapshot": 0
   },
   "fixtures": [
-    {
-      "id": "espn-por.1-401885360",
-      "home": "Rio Ave",
-      "away": "Benfica",
-      "match": "Rio Ave – Benfica",
-      "kickoff": "2026-12-21T18:45:00.000Z",
-      "league": "Primeira Liga",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "por.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
-    },
-    {
-      "id": "espn-esp.2-401883300",
-      "home": "RC Celta Fortuna",
-      "away": "Eldense",
-      "match": "RC Celta Fortuna – Eldense",
-      "kickoff": "2026-12-21T19:30:00.000Z",
-      "league": "Segunda División",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "esp.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=esp.2"
-    },
-    {
-      "id": "fd-SP1-2026-12-21-athbilbao-betis",
-      "home": "Ath Bilbao",
-      "away": "Betis",
-      "match": "Ath Bilbao – Betis",
-      "kickoff": "2026-12-21T20:00:00.000Z",
-      "league": "LaLiga",
-      "source": "Football-Data.co.uk fixtures CSV",
-      "source_code": "SP1",
-      "source_url": "https://www.football-data.co.uk/fixtures.csv",
-      "market": "QUOTE STORICHE (NON LIVE)",
-      "odds": {
-        "1": 1.91,
-        "2": 3.7,
-        "X": 3.8,
-        "Over 2.5": 1.67,
-        "Under 2.5": 2.2
-      },
-      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
-      "quote_snapshot_at": "2026-12-18T21:55:12.327Z"
-    },
-    {
-      "id": "espn-esp.1-401882765",
-      "home": "Athletic Club",
-      "away": "Real Betis",
-      "match": "Athletic Club – Real Betis",
-      "kickoff": "2026-12-21T20:00:00.000Z",
-      "league": "LaLiga",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "esp.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=esp.1"
-    },
-    {
-      "id": "fd-E0-2026-12-21-chelsea-astonvilla",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "match": "Chelsea – Aston Villa",
-      "kickoff": "2026-12-21T20:00:00.000Z",
-      "league": "Premier League",
-      "source": "Football-Data.co.uk fixtures CSV",
-      "source_code": "E0",
-      "source_url": "https://www.football-data.co.uk/fixtures.csv",
-      "market": "QUOTE STORICHE (NON LIVE)",
-      "odds": {
-        "1": 2,
-        "2": 3.4,
-        "X": 3.8,
-        "Over 2.5": 1.57,
-        "Under 2.5": 2.38
-      },
-      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
-      "quote_snapshot_at": "2026-12-18T21:55:12.327Z"
-    },
-    {
-      "id": "espn-por.1-401885362",
-      "home": "FC Famalicao",
-      "away": "FC Porto",
-      "match": "FC Famalicao – FC Porto",
-      "kickoff": "2026-12-21T20:45:00.000Z",
-      "league": "Primeira Liga",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "por.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
-    },
     {
       "id": "espn-por.1-401885363",
       "home": "Braga",
