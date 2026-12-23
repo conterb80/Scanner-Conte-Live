@@ -10806,7 +10806,7 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885358/estoril-sporting-cp"
     }
   ],
-  "updated_at": "2026-12-23T00:41:26.486Z",
+  "updated_at": "2026-12-23T16:49:47.302Z",
   "stats": {
     "records": 168,
     "settled": 168,
@@ -10817,10 +10817,10 @@
   },
   "last_run": {
     "created": 0,
-    "settled": 2,
+    "settled": 0,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-22T20:49:16.081Z",
-    "results_at": "2026-12-22T23:49:00.119Z"
+    "radar_at": "2026-12-23T14:50:19.839Z",
+    "results_at": "2026-12-23T14:51:41.414Z"
   }
 }
