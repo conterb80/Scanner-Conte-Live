@@ -4333,8 +4333,17 @@
         0.35294117647058826,
         0.2647058823529412
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        2
+      ],
+      "brier": 0.5761245674740485,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-23T00:41:26.486Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401885363/academico-de-viseu-braga"
     },
     {
       "id": "espn-por.1-401885358",
@@ -4350,8 +4359,17 @@
         0.35294117647058826,
         0.2647058823529412
       ],
-      "status": "pending",
-      "model": "league-frequency-laplace-v1"
+      "status": "settled",
+      "model": "league-frequency-laplace-v1",
+      "outcome": "1",
+      "score": [
+        3,
+        1
+      ],
+      "brier": 0.5761245674740485,
+      "uniform_brier": 0.6666666666666667,
+      "settled_at": "2026-12-23T00:41:26.486Z",
+      "result_source": "https://www.espn.com/soccer/match/_/gameId/401885358/estoril-sporting-cp"
     }
   ],
   "history": [
@@ -10762,23 +10780,47 @@
       "status": "FT",
       "observed_at": "2026-12-22T02:20:39.938Z",
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885362/fc-porto-fc-famalicao"
+    },
+    {
+      "id": "espn-por.1-401885363",
+      "home": "Braga",
+      "away": "Académico de Viseu",
+      "kickoff": "2026-12-22T18:45:00.000Z",
+      "league_code": "por.1",
+      "home_goals": 3,
+      "away_goals": 2,
+      "status": "FT",
+      "observed_at": "2026-12-23T00:41:26.486Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885363/academico-de-viseu-braga"
+    },
+    {
+      "id": "espn-por.1-401885358",
+      "home": "Sporting CP",
+      "away": "Estoril",
+      "kickoff": "2026-12-22T20:45:00.000Z",
+      "league_code": "por.1",
+      "home_goals": 3,
+      "away_goals": 1,
+      "status": "FT",
+      "observed_at": "2026-12-23T00:41:26.486Z",
+      "source_url": "https://www.espn.com/soccer/match/_/gameId/401885358/estoril-sporting-cp"
     }
   ],
-  "updated_at": "2026-12-22T17:08:11.315Z",
+  "updated_at": "2026-12-23T00:41:26.486Z",
   "stats": {
     "records": 168,
-    "settled": 166,
-    "pending": 2,
-    "history": 534,
-    "mean_brier": 0.6661804860749668,
+    "settled": 168,
+    "pending": 0,
+    "history": 536,
+    "mean_brier": 0.6651083918059084,
     "uniform_brier": 0.6666666666666681
   },
   "last_run": {
     "created": 0,
-    "settled": 0,
-    "insufficient_training": 4,
+    "settled": 2,
+    "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-22T14:56:39.486Z",
-    "results_at": "2026-12-22T14:57:54.512Z"
+    "radar_at": "2026-12-22T20:49:16.081Z",
+    "results_at": "2026-12-22T23:49:00.119Z"
   }
 }
