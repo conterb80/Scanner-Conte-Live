@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-22T20:49:16.081Z",
+  "generated_at": "2026-12-23T14:50:19.839Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -8,7 +8,7 @@
   "source_status": {
     "espn_requests_ok": 39,
     "espn_requests_failed": 0,
-    "football_data_snapshot_at": "2026-12-18T21:55:12.327Z",
+    "football_data_snapshot_at": "2026-12-22T20:51:49.118Z",
     "additional_sources": {
       "openligadb": {
         "requests": 2,
