@@ -4676,6 +4676,40 @@
       ],
       "status": "pending",
       "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-eng.1-401878733",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "source_code": "eng.1",
+      "kickoff": "2026-12-26T17:30:00.000Z",
+      "captured_at": "2026-12-25T00:37:45.229Z",
+      "training_n": 60,
+      "probabilities": [
+        0.4444444444444444,
+        0.3333333333333333,
+        0.2222222222222222
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-eng.1-401878732",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "Premier League",
+      "source_code": "eng.1",
+      "kickoff": "2026-12-26T20:00:00.000Z",
+      "captured_at": "2026-12-25T00:37:45.229Z",
+      "training_n": 60,
+      "probabilities": [
+        0.4444444444444444,
+        0.3333333333333333,
+        0.2222222222222222
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
     }
   ],
   "history": [
@@ -11112,21 +11146,21 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885358/estoril-sporting-cp"
     }
   ],
-  "updated_at": "2026-12-24T16:46:39.884Z",
+  "updated_at": "2026-12-25T00:37:45.229Z",
   "stats": {
-    "records": 186,
+    "records": 188,
     "settled": 168,
-    "pending": 18,
+    "pending": 20,
     "history": 536,
     "mean_brier": 0.6651083918059084,
     "uniform_brier": 0.6666666666666681
   },
   "last_run": {
-    "created": 18,
+    "created": 2,
     "settled": 0,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-24T14:48:03.895Z",
-    "results_at": "2026-12-24T14:49:21.413Z"
+    "radar_at": "2026-12-24T20:36:30.957Z",
+    "results_at": "2026-12-24T23:26:49.404Z"
   }
 }
