@@ -4710,6 +4710,193 @@
       ],
       "status": "pending",
       "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899473",
+      "home": "Modena",
+      "away": "Palermo",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T11:30:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899479",
+      "home": "Arezzo",
+      "away": "Vicenza",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899477",
+      "home": "Catanzaro",
+      "away": "Empoli",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-eng.1-401878736",
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "league": "Premier League",
+      "source_code": "eng.1",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 60,
+      "probabilities": [
+        0.4444444444444444,
+        0.3333333333333333,
+        0.2222222222222222
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899475",
+      "home": "Cremonese",
+      "away": "Ascoli",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899474",
+      "home": "Mantova",
+      "away": "Padova",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899471",
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899470",
+      "home": "Virtus Entella",
+      "away": "Benevento",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-por.1-401885351",
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "league": "Primeira Liga",
+      "source_code": "por.1",
+      "kickoff": "2026-12-27T15:30:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 36,
+      "probabilities": [
+        0.38461538461538464,
+        0.3333333333333333,
+        0.28205128205128205
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-ita.2-401899476",
+      "home": "Cesena",
+      "away": "Pisa",
+      "league": "Italia Serie B",
+      "source_code": "ita.2",
+      "kickoff": "2026-12-27T16:15:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 70,
+      "probabilities": [
+        0.4931506849315068,
+        0.273972602739726,
+        0.2328767123287671
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
+    },
+    {
+      "id": "espn-eng.1-401879195",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "source_code": "eng.1",
+      "kickoff": "2026-12-27T16:30:00.000Z",
+      "captured_at": "2026-12-25T16:48:07.711Z",
+      "training_n": 60,
+      "probabilities": [
+        0.4444444444444444,
+        0.3333333333333333,
+        0.2222222222222222
+      ],
+      "status": "pending",
+      "model": "league-frequency-laplace-v1"
     }
   ],
   "history": [
@@ -11146,21 +11333,21 @@
       "source_url": "https://www.espn.com/soccer/match/_/gameId/401885358/estoril-sporting-cp"
     }
   ],
-  "updated_at": "2026-12-25T00:37:45.229Z",
+  "updated_at": "2026-12-25T16:48:07.711Z",
   "stats": {
-    "records": 188,
+    "records": 199,
     "settled": 168,
-    "pending": 20,
+    "pending": 31,
     "history": 536,
     "mean_brier": 0.6651083918059084,
     "uniform_brier": 0.6666666666666681
   },
   "last_run": {
-    "created": 2,
+    "created": 11,
     "settled": 0,
     "insufficient_training": 0,
     "feeds_recent": true,
-    "radar_at": "2026-12-24T20:36:30.957Z",
-    "results_at": "2026-12-24T23:26:49.404Z"
+    "radar_at": "2026-12-25T14:42:43.645Z",
+    "results_at": "2026-12-25T14:45:13.285Z"
   }
 }
