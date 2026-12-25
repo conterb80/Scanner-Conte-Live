@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-25T14:42:43.645Z",
+  "generated_at": "2026-12-25T20:31:19.688Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -18,9 +18,10 @@
       },
       "thesportsdb": {
         "requests": 2,
-        "ok": 2,
-        "failed": 0,
-        "fixtures": 0
+        "ok": 0,
+        "failed": 2,
+        "fixtures": 0,
+        "last_error": "HTTP 429"
       }
     }
   },
