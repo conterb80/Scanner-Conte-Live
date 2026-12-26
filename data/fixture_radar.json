@@ -1,6 +1,6 @@
 {
   "schema": "scanner-conte-fixture-radar-v1",
-  "generated_at": "2026-12-25T20:31:19.688Z",
+  "generated_at": "2026-12-26T14:06:30.567Z",
   "scope": "Partite future prossime 72 ore; fonti parziali; nessuna quota Bet365 in tempo reale.",
   "auto_bets": false,
   "auto_predictions": false,
@@ -8,7 +8,7 @@
   "source_status": {
     "espn_requests_ok": 39,
     "espn_requests_failed": 0,
-    "football_data_snapshot_at": "2026-12-22T20:51:49.118Z",
+    "football_data_snapshot_at": "2026-12-25T22:49:39.638Z",
     "additional_sources": {
       "openligadb": {
         "requests": 2,
@@ -18,63 +18,42 @@
       },
       "thesportsdb": {
         "requests": 2,
-        "ok": 0,
-        "failed": 2,
-        "fixtures": 0,
-        "last_error": "HTTP 429"
+        "ok": 2,
+        "failed": 0,
+        "fixtures": 0
       }
     }
   },
   "stats": {
-    "matches": 33,
+    "matches": 63,
     "days": {
-      "2026-12-26": 20,
-      "2026-12-27": 13
+      "2026-12-26": 44,
+      "2026-12-27": 16,
+      "2026-12-28": 3
     },
-    "with_historical_snapshot": 0
+    "with_historical_snapshot": 41
   },
   "fixtures": [
     {
-      "id": "espn-eng.1-401878737",
-      "home": "Aston Villa",
-      "away": "Leeds United",
-      "match": "Aston Villa – Leeds United",
-      "kickoff": "2026-12-26T12:30:00.000Z",
-      "league": "Premier League",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
-    },
-    {
-      "id": "espn-eng.2-401880075",
-      "home": "Bolton Wanderers",
-      "away": "Burnley",
-      "match": "Bolton Wanderers – Burnley",
-      "kickoff": "2026-12-26T12:30:00.000Z",
+      "id": "fd-E1-2026-12-26-blackburn-birmingham",
+      "home": "Blackburn",
+      "away": "Birmingham",
+      "match": "Blackburn – Birmingham",
+      "kickoff": "2026-12-26T15:00:00.000Z",
       "league": "Championship",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
-    },
-    {
-      "id": "espn-eng.2-401879681",
-      "home": "Sheffield United",
-      "away": "Middlesbrough",
-      "match": "Sheffield United – Middlesbrough",
-      "kickoff": "2026-12-26T12:30:00.000Z",
-      "league": "Championship",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.6,
+        "2": 2,
+        "X": 3.5,
+        "Over 2.5": 1.8,
+        "Under 2.5": 2
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.2-401880076",
@@ -91,6 +70,69 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
     },
     {
+      "id": "fd-E2-2026-12-26-bradford-stockport",
+      "home": "Bradford",
+      "away": "Stockport",
+      "match": "Bradford – Stockport",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.2,
+        "2": 2.2,
+        "X": 3.3,
+        "Over 2.5": 1.85,
+        "Under 2.5": 1.95
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E2-2026-12-26-burton-sheffieldweds",
+      "home": "Burton",
+      "away": "Sheffield Weds",
+      "match": "Burton – Sheffield Weds",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.5,
+        "2": 2,
+        "X": 3.5,
+        "Over 2.5": 1.7,
+        "Under 2.5": 2.1
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E1-2026-12-26-cardiff-millwall",
+      "home": "Cardiff",
+      "away": "Millwall",
+      "match": "Cardiff – Millwall",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.1,
+        "2": 3.1,
+        "X": 3.7,
+        "Over 2.5": 1.5,
+        "Under 2.5": 2.63
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
       "id": "espn-eng.2-401880074",
       "home": "Cardiff City",
       "away": "Millwall",
@@ -103,6 +145,27 @@
       "odds": null,
       "quote_status": "NOT_AVAILABLE",
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
+    },
+    {
+      "id": "fd-E1-2026-12-26-charlton-southampton",
+      "home": "Charlton",
+      "away": "Southampton",
+      "match": "Charlton – Southampton",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.75,
+        "2": 1.91,
+        "X": 3.6,
+        "Over 2.5": 1.73,
+        "Under 2.5": 2.1
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.2-401880073",
@@ -119,18 +182,67 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
     },
     {
-      "id": "espn-eng.1-401879197",
+      "id": "fd-E2-2026-12-26-doncaster-wigan",
+      "home": "Doncaster",
+      "away": "Wigan",
+      "match": "Doncaster – Wigan",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.15,
+        "2": 3.3,
+        "X": 3.3,
+        "Over 2.5": 1.8,
+        "Under 2.5": 2
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E0-2026-12-26-everton-sunderland",
       "home": "Everton",
       "away": "Sunderland",
       "match": "Everton – Sunderland",
       "kickoff": "2026-12-26T15:00:00.000Z",
       "league": "Premier League",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.1",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.85,
+        "2": 4.33,
+        "X": 3.5,
+        "Over 2.5": 2.1,
+        "Under 2.5": 1.73
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E0-2026-12-26-fulham-brighton",
+      "home": "Fulham",
+      "away": "Brighton",
+      "match": "Fulham – Brighton",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.9,
+        "2": 1.91,
+        "X": 3.7,
+        "Over 2.5": 1.8,
+        "Under 2.5": 2
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.1-401878734",
@@ -147,6 +259,48 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
     },
     {
+      "id": "fd-E2-2026-12-26-huddersfield-blackpool",
+      "home": "Huddersfield",
+      "away": "Blackpool",
+      "match": "Huddersfield – Blackpool",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.33,
+        "2": 7.5,
+        "X": 5.25,
+        "Over 2.5": 1.53,
+        "Under 2.5": 2.4
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E0-2026-12-26-ipswich-brentford",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "match": "Ipswich – Brentford",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 4.75,
+        "2": 1.65,
+        "X": 4.1,
+        "Over 2.5": 1.62,
+        "Under 2.5": 2.3
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
       "id": "espn-eng.1-401879196",
       "home": "Ipswich Town",
       "away": "Brentford",
@@ -159,6 +313,48 @@
       "odds": null,
       "quote_status": "NOT_AVAILABLE",
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
+    },
+    {
+      "id": "fd-E2-2026-12-26-leicester-afcwimbledon",
+      "home": "Leicester",
+      "away": "AFC Wimbledon",
+      "match": "Leicester – AFC Wimbledon",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.29,
+        "2": 9,
+        "X": 5.5,
+        "Over 2.5": 1.44,
+        "Under 2.5": 2.7
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E1-2026-12-26-lincoln-westbrom",
+      "home": "Lincoln",
+      "away": "West Brom",
+      "match": "Lincoln – West Brom",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 4.2,
+        "2": 1.9,
+        "X": 3.3,
+        "Over 2.5": 2.2,
+        "Under 2.5": 1.67
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.2-401880072",
@@ -175,18 +371,172 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
     },
     {
-      "id": "espn-eng.2-401880071",
+      "id": "fd-E2-2026-12-26-luton-bromley",
+      "home": "Luton",
+      "away": "Bromley",
+      "match": "Luton – Bromley",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.25,
+        "2": 9.5,
+        "X": 6,
+        "Over 2.5": 1.4,
+        "Under 2.5": 2.88
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E2-2026-12-26-mansfield-barnsley",
+      "home": "Mansfield",
+      "away": "Barnsley",
+      "match": "Mansfield – Barnsley",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.95,
+        "2": 3.4,
+        "X": 3.7,
+        "Over 2.5": 1.53,
+        "Under 2.5": 2.4
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E2-2026-12-26-miltonkeynesdons-leytonorient",
+      "home": "Milton Keynes Dons",
+      "away": "Leyton Orient",
+      "match": "Milton Keynes Dons – Leyton Orient",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.8,
+        "2": 4.2,
+        "X": 3.6,
+        "Over 2.5": 1.73,
+        "Under 2.5": 2.08
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E2-2026-12-26-nottscounty-cambridge",
+      "home": "Notts County",
+      "away": "Cambridge",
+      "match": "Notts County – Cambridge",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.85,
+        "2": 4.1,
+        "X": 3.4,
+        "Over 2.5": 2.1,
+        "Under 2.5": 1.7
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E2-2026-12-26-oxford-plymouth",
+      "home": "Oxford",
+      "away": "Plymouth",
+      "match": "Oxford – Plymouth",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.85,
+        "2": 4,
+        "X": 3.5,
+        "Over 2.5": 1.67,
+        "Under 2.5": 2.15
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E2-2026-12-26-peterboro-wycombe",
+      "home": "Peterboro",
+      "away": "Wycombe",
+      "match": "Peterboro – Wycombe",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.63,
+        "2": 2.4,
+        "X": 3.6,
+        "Over 2.5": 1.57,
+        "Under 2.5": 2.35
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E1-2026-12-26-portsmouth-watford",
       "home": "Portsmouth",
       "away": "Watford",
       "match": "Portsmouth – Watford",
       "kickoff": "2026-12-26T15:00:00.000Z",
       "league": "Championship",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.91,
+        "2": 4,
+        "X": 3.4,
+        "Over 2.5": 2.1,
+        "Under 2.5": 1.73
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E1-2026-12-26-preston-derby",
+      "home": "Preston",
+      "away": "Derby",
+      "match": "Preston – Derby",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.45,
+        "2": 2.88,
+        "X": 3.25,
+        "Over 2.5": 2,
+        "Under 2.5": 1.8
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.2-401880070",
@@ -203,6 +553,27 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
     },
     {
+      "id": "fd-E1-2026-12-26-qpr-bristolcity",
+      "home": "QPR",
+      "away": "Bristol City",
+      "match": "QPR – Bristol City",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.67,
+        "2": 5,
+        "X": 3.8,
+        "Over 2.5": 1.73,
+        "Under 2.5": 2.1
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
       "id": "espn-eng.2-401880069",
       "home": "Queens Park Rangers",
       "away": "Bristol City",
@@ -215,6 +586,48 @@
       "odds": null,
       "quote_status": "NOT_AVAILABLE",
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
+    },
+    {
+      "id": "fd-E2-2026-12-26-stevenage-reading",
+      "home": "Stevenage",
+      "away": "Reading",
+      "match": "Stevenage – Reading",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "League One",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.4,
+        "2": 2.05,
+        "X": 3.4,
+        "Over 2.5": 1.85,
+        "Under 2.5": 1.95
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E1-2026-12-26-stoke-wrexham",
+      "home": "Stoke",
+      "away": "Wrexham",
+      "match": "Stoke – Wrexham",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.2,
+        "2": 3.5,
+        "X": 3.1,
+        "Over 2.5": 2.63,
+        "Under 2.5": 1.5
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.2-401879680",
@@ -231,6 +644,27 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
     },
     {
+      "id": "fd-E0-2026-12-26-tottenham-bournemouth",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "match": "Tottenham – Bournemouth",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.25,
+        "2": 3,
+        "X": 3.6,
+        "Over 2.5": 1.73,
+        "Under 2.5": 2.1
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
       "id": "espn-eng.1-401878731",
       "home": "Tottenham Hotspur",
       "away": "AFC Bournemouth",
@@ -243,6 +677,27 @@
       "odds": null,
       "quote_status": "NOT_AVAILABLE",
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
+    },
+    {
+      "id": "fd-E1-2026-12-26-westham-norwich",
+      "home": "West Ham",
+      "away": "Norwich",
+      "match": "West Ham – Norwich",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.73,
+        "2": 4.33,
+        "X": 4.1,
+        "Over 2.5": 1.62,
+        "Under 2.5": 2.3
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.2-401879679",
@@ -273,6 +728,48 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.2"
     },
     {
+      "id": "fd-E1-2026-12-26-wolves-swansea",
+      "home": "Wolves",
+      "away": "Swansea",
+      "match": "Wolves – Swansea",
+      "kickoff": "2026-12-26T15:00:00.000Z",
+      "league": "Championship",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E1",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.55,
+        "2": 6,
+        "X": 4,
+        "Over 2.5": 1.67,
+        "Under 2.5": 2.2
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-I2-2026-12-26-avellino-juvestabia",
+      "home": "Avellino",
+      "away": "Juve Stabia",
+      "match": "Avellino – Juve Stabia",
+      "kickoff": "2026-12-26T16:15:00.000Z",
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.81,
+        "2": 4.1,
+        "X": 3.5,
+        "Over 2.5": 1.8,
+        "Under 2.5": 2
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
       "id": "espn-ita.2-401899478",
       "home": "US Avellino",
       "away": "Juve Stabia",
@@ -285,6 +782,27 @@
       "odds": null,
       "quote_status": "NOT_AVAILABLE",
       "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+    },
+    {
+      "id": "fd-E0-2026-12-26-hull-liverpool",
+      "home": "Hull",
+      "away": "Liverpool",
+      "match": "Hull – Liverpool",
+      "kickoff": "2026-12-26T17:30:00.000Z",
+      "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 5.5,
+        "2": 1.57,
+        "X": 4.5,
+        "Over 2.5": 1.57,
+        "Under 2.5": 2.38
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.1-401878733",
@@ -301,6 +819,27 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
     },
     {
+      "id": "fd-E0-2026-12-26-newcastle-mancity",
+      "home": "Newcastle",
+      "away": "Man City",
+      "match": "Newcastle – Man City",
+      "kickoff": "2026-12-26T20:00:00.000Z",
+      "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.9,
+        "2": 1.85,
+        "X": 3.9,
+        "Over 2.5": 1.53,
+        "Under 2.5": 2.5
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
       "id": "espn-eng.1-401878732",
       "home": "Newcastle United",
       "away": "Manchester City",
@@ -315,46 +854,88 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
     },
     {
-      "id": "espn-ita.2-401899473",
+      "id": "fd-I2-2026-12-27-modena-palermo",
       "home": "Modena",
       "away": "Palermo",
       "match": "Modena – Palermo",
       "kickoff": "2026-12-27T11:30:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.15,
+        "2": 3.25,
+        "X": 3.3,
+        "Over 2.5": 1.85,
+        "Under 2.5": 1.95
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
-      "id": "espn-ita.2-401899479",
+      "id": "fd-I2-2026-12-27-arezzo-vicenza",
       "home": "Arezzo",
       "away": "Vicenza",
       "match": "Arezzo – Vicenza",
       "kickoff": "2026-12-27T14:00:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.2,
+        "2": 3.4,
+        "X": 3.1,
+        "Over 2.5": 2.15,
+        "Under 2.5": 1.67
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
-      "id": "espn-ita.2-401899477",
+      "id": "fd-I2-2026-12-27-catanzaro-empoli",
       "home": "Catanzaro",
       "away": "Empoli",
       "match": "Catanzaro – Empoli",
       "kickoff": "2026-12-27T14:00:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.76,
+        "2": 4.5,
+        "X": 3.6,
+        "Over 2.5": 1.7,
+        "Under 2.5": 2.1
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E0-2026-12-27-coventry-chelsea",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "match": "Coventry – Chelsea",
+      "kickoff": "2026-12-27T14:00:00.000Z",
+      "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 4.5,
+        "2": 1.65,
+        "X": 4.5,
+        "Over 2.5": 1.53,
+        "Under 2.5": 2.5
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.1-401878736",
@@ -371,60 +952,88 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
     },
     {
-      "id": "espn-ita.2-401899475",
+      "id": "fd-I2-2026-12-27-cremonese-ascoli",
       "home": "Cremonese",
       "away": "Ascoli",
       "match": "Cremonese – Ascoli",
       "kickoff": "2026-12-27T14:00:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.05,
+        "2": 3.4,
+        "X": 3.4,
+        "Over 2.5": 1.7,
+        "Under 2.5": 2.1
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
-      "id": "espn-ita.2-401899474",
+      "id": "fd-I2-2026-12-27-mantova-padova",
       "home": "Mantova",
       "away": "Padova",
       "match": "Mantova – Padova",
       "kickoff": "2026-12-27T14:00:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.46,
+        "2": 6.5,
+        "X": 4.1,
+        "Over 2.5": 1.65,
+        "Under 2.5": 2.2
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
-      "id": "espn-ita.2-401899471",
+      "id": "fd-I2-2026-12-27-sudtirol-carrarese",
       "home": "Sudtirol",
       "away": "Carrarese",
       "match": "Sudtirol – Carrarese",
       "kickoff": "2026-12-27T14:00:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.7,
+        "2": 2.6,
+        "X": 3.1,
+        "Over 2.5": 2.2,
+        "Under 2.5": 1.65
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
-      "id": "espn-ita.2-401899470",
+      "id": "fd-I2-2026-12-27-virtusentella-benevento",
       "home": "Virtus Entella",
       "away": "Benevento",
       "match": "Virtus Entella – Benevento",
       "kickoff": "2026-12-27T14:00:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.6,
+        "2": 2.1,
+        "X": 3.1,
+        "Over 2.5": 2.1,
+        "Under 2.5": 1.7
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-por.1-401885351",
@@ -441,18 +1050,46 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
     },
     {
-      "id": "espn-ita.2-401899476",
+      "id": "fd-I2-2026-12-27-cesena-pisa",
       "home": "Cesena",
       "away": "Pisa",
       "match": "Cesena – Pisa",
       "kickoff": "2026-12-27T16:15:00.000Z",
-      "league": "Italia Serie B",
-      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "ita.2",
-      "market": "NESSUNA QUOTA LIVE",
-      "odds": null,
-      "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 3.4,
+        "2": 2.1,
+        "X": 3.3,
+        "Over 2.5": 1.8,
+        "Under 2.5": 2
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E0-2026-12-27-manunited-nottmforest",
+      "home": "Man United",
+      "away": "Nott'm Forest",
+      "match": "Man United – Nott'm Forest",
+      "kickoff": "2026-12-27T16:30:00.000Z",
+      "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 1.95,
+        "2": 3.6,
+        "X": 3.8,
+        "Over 2.5": 1.62,
+        "Under 2.5": 2.3
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
     },
     {
       "id": "espn-eng.1-401879195",
@@ -483,18 +1120,88 @@
       "source_url": "https://www.espn.com/soccer/scoreboard?league=ita.2"
     },
     {
-      "id": "espn-eng.1-401878735",
+      "id": "fd-I2-2026-12-27-sampdoria-verona",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "match": "Sampdoria – Verona",
+      "kickoff": "2026-12-27T18:30:00.000Z",
+      "league": "Serie B",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "I2",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 2.8,
+        "2": 2.45,
+        "X": 3.1,
+        "Over 2.5": 2.1,
+        "Under 2.5": 1.7
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "fd-E0-2026-12-27-crystalpalace-arsenal",
       "home": "Crystal Palace",
       "away": "Arsenal",
       "match": "Crystal Palace – Arsenal",
       "kickoff": "2026-12-27T19:00:00.000Z",
       "league": "Premier League",
+      "source": "Football-Data.co.uk fixtures CSV",
+      "source_code": "E0",
+      "source_url": "https://www.football-data.co.uk/fixtures.csv",
+      "market": "QUOTE STORICHE (NON LIVE)",
+      "odds": {
+        "1": 7,
+        "2": 1.44,
+        "X": 4.75,
+        "Over 2.5": 1.57,
+        "Under 2.5": 2.38
+      },
+      "quote_status": "HISTORICAL_SNAPSHOT_NOT_LIVE",
+      "quote_snapshot_at": "2026-12-25T22:49:39.638Z"
+    },
+    {
+      "id": "espn-por.1-401885354",
+      "home": "Maritimo",
+      "away": "Braga",
+      "match": "Maritimo – Braga",
+      "kickoff": "2026-12-28T18:00:00.000Z",
+      "league": "Primeira Liga",
       "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
-      "source_code": "eng.1",
+      "source_code": "por.1",
       "market": "NESSUNA QUOTA LIVE",
       "odds": null,
       "quote_status": "NOT_AVAILABLE",
-      "source_url": "https://www.espn.com/soccer/scoreboard?league=eng.1"
+      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
+    },
+    {
+      "id": "espn-por.1-401885355",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "match": "Gil Vicente – Arouca",
+      "kickoff": "2026-12-28T18:45:00.000Z",
+      "league": "Primeira Liga",
+      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
+      "source_code": "por.1",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE",
+      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
+    },
+    {
+      "id": "espn-por.1-401885352",
+      "home": "FC Porto",
+      "away": "C.D. Nacional",
+      "match": "FC Porto – C.D. Nacional",
+      "kickoff": "2026-12-28T20:45:00.000Z",
+      "league": "Primeira Liga",
+      "source": "ESPN scoreboard (calendario pubblico non ufficiale)",
+      "source_code": "por.1",
+      "market": "NESSUNA QUOTA LIVE",
+      "odds": null,
+      "quote_status": "NOT_AVAILABLE",
+      "source_url": "https://www.espn.com/soccer/scoreboard?league=por.1"
     }
   ]
 }
